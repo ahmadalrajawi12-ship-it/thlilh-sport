@@ -1,0 +1,1981 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><script data-bard-client-injected="true">(function(firebaseConfig, initialAuthToken, appId) {
+        window.__firebase_config = firebaseConfig;
+        window.__initial_auth_token = initialAuthToken;
+        window.__app_id = appId;
+            })("\n{\n  \"apiKey\": \"AIzaSyCqyCcs2R2e7AegGjvFAwG98wlamtbHvZY\",\n  \"authDomain\": \"bard-frontend.firebaseapp.com\",\n  \"projectId\": \"bard-frontend\",\n  \"storageBucket\": \"bard-frontend.firebasestorage.app\",\n  \"messagingSenderId\": \"175205271074\",\n  \"appId\": \"1:175205271074:web:2b7bd4d34d33bf38e6ec7b\"\n}\n","eyJhbGciOiJSUzI1NiIsImtpZCI6IjExNjRiNzdiNDMzZDdhMDAyMWI4NjE4YjhjYTU3ZTMyZGI5MWUxMTMiLCJ0eXAiOiJKV1QifQ.eyJzdWIiOiJmaXJlYmFzZS1hZG1pbnNkay1mYnN2Y0BiYXJkLWZyb250ZW5kLmlhbS5nc2VydmljZWFjY291bnQuY29tIiwiYXVkIjoiaHR0cHM6Ly9pZGVudGl0eXRvb2xraXQuZ29vZ2xlYXBpcy5jb20vZ29vZ2xlLmlkZW50aXR5LmlkZW50aXR5dG9vbGtpdC52MS5JZGVudGl0eVRvb2xraXQiLCJ1aWQiOiIwNjU1ODk4OTM2OTkxNDU0MDk5MSIsImlzcyI6ImZpcmViYXNlLWFkbWluc2RrLWZic3ZjQGJhcmQtZnJvbnRlbmQuaWFtLmdzZXJ2aWNlYWNjb3VudC5jb20iLCJjbGFpbXMiOnsiYXBwSWQiOiJkM2Y5ZTkxZDc2MzZhZTRhMjU1ZjU1Y2M4MGJkYTllYS11c19hemVtbW91cl9hbmFseXRpY3MuaHRtbC03OTYifSwiZXhwIjoxNzk2NDkzMzU3LCJpYXQiOjE3OTY0ODk3NTcsImFsZyI6IlJTMjU2In0.GelRsXglB_xHuRFL_aXPcmlhAGVR7ZbXQNrXgAKGAwR5tdb3OvJrdTyVMc-m3J4BmU2GK59AjBaPtzst6Krhv8Xwa0ZIwiaBq2g0XGIBC081u2Bv1opGGjvOl-JZg0m0HJwzotUHjPn2KOXwukp0UqBZEKJxB2U8WEDq1R-PYDtqpBWvNDE990yYz4bElmo8wVChAbmKVM7f864zCaI01LcBI9-1ppWPRv-3UZazXBo4bdNhSBWHPFb8nFj9JAIICYGD6WoGk3qrcrvSYCZqFtPQGV4xL-ISkcs-sG9KavBRhKD4fcls0zAkq21FlRbMj1yEs_upOn6DaxMgc8cCow","d3f9e91d7636ae4a255f55cc80bda9ea-us_azemmour_analytics.html-796")</script><script data-bard-client-injected="true">
+  document.addEventListener('input', (event) => {
+    if (event.target && (event.target.isContentEditable || event.target.hasAttribute('contenteditable'))) {
+      const clonedDoc = document.cloneNode(true);
+      const injectedScripts = clonedDoc.querySelectorAll('[data-bard-client-injected="true"]');
+      injectedScripts.forEach(el => el.remove());
+      window.parent.postMessage({
+        type: 'inlineEdit',
+        html: '<!DOCTYPE html>\n' + clonedDoc.documentElement.outerHTML
+      }, '*');
+    }
+  });
+</script><script data-bard-client-injected="true">(function(){'use strict';window.addEventListener("message",a=>{a.data&&a.data.type==="SUPPLEMENTAL_DATA_UPDATE"&&window.dispatchEvent(new CustomEvent("supplementaldataupdate",{detail:a.data.data}))});}).call(this);
+</script><script data-bard-client-injected="true">(function(){'use strict';var k=typeof Object.defineProperties=="function"?Object.defineProperty:function(a,b,d){if(a==Array.prototype||a==Object.prototype)return a;a[b]=d.value;return a};function m(a){a=["object"==typeof globalThis&&globalThis,a,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var b=0;b<a.length;++b){var d=a[b];if(d&&d.Math==Math)return d}throw Error("Cannot find global object");}var q=m(this);
+function r(a,b){if(b)a:{var d=q;a=a.split(".");for(var c=0;c<a.length-1;c++){var e=a[c];if(!(e in d))break a;d=d[e]}a=a[a.length-1];c=d[a];b=b(c);b!=c&&b!=null&&k(d,a,{configurable:!0,writable:!0,value:b})}}function t(a){function b(c){return a.next(c)}function d(c){return a.throw(c)}return new Promise(function(c,e){function f(g){g.done?c(g.value):Promise.resolve(g.value).then(b,d).then(f,e)}f(a.next())})}function u(a){return t(a())}
+r("Object.values",function(a){return a?a:function(b){var d=[],c;for(c in b)Object.prototype.hasOwnProperty.call(b,c)&&d.push(b[c]);return d}});r("Array.prototype.includes",function(a){return a?a:function(b,d){var c=this;c instanceof String&&(c=String(c));var e=c.length;d=d||0;for(d<0&&(d=Math.max(d+e,0));d<e;d++){var f=c[d];if(f===b||Object.is(f,b))return!0}return!1}});/*
+
+ MIT License
+
+ Copyright (c) 2017-2023 W.Y.
+
+ Permission is hereby granted, free of charge, to any person obtaining a copy
+ of this software and associated documentation files (the "Software"), to deal
+ in the Software without restriction, including without limitation the rights
+ to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ copies of the Software, and to permit persons to whom the Software is
+ furnished to do so, subject to the following conditions:
+
+ The above copyright notice and this permission notice shall be included in
+ all copies or substantial portions of the Software.
+
+ THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ SOFTWARE.
+
+*/
+function v(a,b){var d=a.style;b.backgroundColor&&(d.backgroundColor=b.backgroundColor);b.width&&(d.width=`${b.width}px`);b.height&&(d.height=`${b.height}px`);var c=b.style;c!=null&&Object.keys(c).forEach(e=>{d[e]=c[e]})};var aa=(()=>{var a=0;return()=>{a+=1;return`u${`0000${(Math.random()*1679616<<0).toString(36)}`.slice(-4)}${a}`}})();function w(a){var b=[];for(let d=0,c=a.length;d<c;d++)b.push(a[d]);return b}let y=null;function z(a={}){return y?y:a.u?y=a.u:y=w(window.getComputedStyle(document.documentElement))}function A(a,b){return(a=(a.ownerDocument.defaultView||window).getComputedStyle(a).getPropertyValue(b))?parseFloat(a.replace("px","")):0}
+function B(a,b={}){var d;if(!(d=b.width)){d=A(a,"border-left-width");var c=A(a,"border-right-width");d=a.clientWidth+d+c}(b=b.height)||(b=A(a,"border-top-width"),c=A(a,"border-bottom-width"),b=a.clientHeight+b+c);return{width:d,height:b}}function C(a){return new Promise((b,d)=>{var c=new Image;c.onload=()=>{c.decode().then(()=>{requestAnimationFrame(()=>b(c))})};c.onerror=d;c.crossOrigin="anonymous";c.decoding="async";c.src=a})}
+function ba(a){return u(function*(){return Promise.resolve().then(()=>(new XMLSerializer).serializeToString(a)).then(encodeURIComponent).then(b=>`data:image/svg+xml;charset=utf-8,${b}`)})}
+function ca(a,b,d){return u(function*(){var c=document.createElementNS("http://www.w3.org/2000/svg","svg"),e=document.createElementNS("http://www.w3.org/2000/svg","foreignObject");c.setAttribute("width",`${b}`);c.setAttribute("height",`${d}`);c.setAttribute("viewBox",`0 0 ${b} ${d}`);e.setAttribute("width","100%");e.setAttribute("height","100%");e.setAttribute("x","0");e.setAttribute("y","0");e.setAttribute("externalResourcesRequired","true");c.appendChild(e);e.appendChild(a);return ba(c)})}
+var D=(a,b)=>{if(a instanceof b)return!0;a=Object.getPrototypeOf(a);return a===null?!1:a.constructor.name===b.name||D(a,b)};function da(a,b){return z(b).map(d=>{var c=a.getPropertyValue(d),e=a.getPropertyPriority(d);return`${d}: ${c}${e?" !important":""};`}).join(" ")}
+function E(a,b,d,c){a=window.getComputedStyle(a,d);var e=a.getPropertyValue("content");if(e!==""&&e!=="none"){var f=aa();try{b.className=`${b.className} ${f}`}catch(h){return}e=document.createElement("style");var g=e.appendChild;d=`.${f}:${d}`;a.cssText?(c=a.getPropertyValue("content"),c=`${a.cssText} content: '${c.replace(/'|"/g,"")}';`):c=da(a,c);g.call(e,document.createTextNode(`${d}{${c}}`));b.appendChild(e)}};function F(a){return a.search(/^(data:)/)!==-1}function G(a,b,d){return u(function*(){var c=yield fetch(a,b);if(c.status===404)throw Error(`Resource "${c.url}" not found`);var e=yield c.blob();return new Promise((f,g)=>{var h=new FileReader;h.onerror=g;h.onloadend=()=>{try{f(d({v:c,result:h.result}))}catch(l){g(l)}};h.readAsDataURL(e)})})}const H={};function ea(a,b,d){var c=a.replace(/\?.*/,"");d&&(c=a);/ttf|otf|eot|woff2?/i.test(c)&&(c=c.replace(/.*\//,""));return b?`[${b}]${c}`:c}
+function I(a,b,d){return u(function*(){var c=ea(a,b,d.F);if(H[c]!=null)return H[c];d.B&&(a+=(/\?/.test(a)?"&":"?")+(new Date).getTime());try{let f=yield G(a,d.l,({v:g,result:h})=>{b||(b=g.headers.get("Content-Type")||"");return h.split(/,/)[1]});var e=`data:${b};base64,${f}`}catch(f){e=d.o||""}return H[c]=e})};const J={R:"application/font-woff",S:"application/font-woff",O:"application/font-truetype",C:"application/vnd.ms-fontobject",J:"image/png",H:"image/jpeg",G:"image/jpeg",D:"image/gif",N:"image/tiff",M:"image/svg+xml",P:"image/webp"};function K(a){return(a=/\.([^./]*?)$/g.exec(a))?a[1]:""};function fa(a){return u(function*(){var b=a.toDataURL();return b==="data:,"?a.cloneNode(!1):C(b)})}function ha(a,b){return u(function*(){if(a.currentSrc){var d=document.createElement("canvas");let c=d.getContext("2d");d.width=a.clientWidth;d.height=a.clientHeight;c==null||c.drawImage(a,0,0,d.width,d.height);d=d.toDataURL();return C(d)}d=a.poster;d=yield I(d,J[K(d).toLowerCase()]||"",b);return C(d)})}
+function ia(a,b){return u(function*(){try{let d;if(a==null?0:(d=a.contentDocument)==null?0:d.body)return yield L(a.contentDocument.body,b,!0)}catch(d){}return a.cloneNode(!1)})}function ja(a,b){return u(function*(){return D(a,HTMLCanvasElement)?fa(a):D(a,HTMLVideoElement)?ha(a,b):D(a,HTMLIFrameElement)?ia(a,b):a.cloneNode(a.tagName!=null&&a.tagName.toUpperCase()==="SVG")})}
+function ka(a,b,d){return u(function*(){if(b.tagName!=null&&b.tagName.toUpperCase()==="SVG")return b;var c=[];if(a.tagName!=null&&a.tagName.toUpperCase()==="SLOT"&&a.assignedNodes)c=w(a.assignedNodes());else{let e;if(D(a,HTMLIFrameElement)&&((e=a.contentDocument)==null?0:e.body))c=w(a.contentDocument.body.childNodes);else{let f;c=w(((f=a.shadowRoot)!=null?f:a).childNodes)}}if(c.length===0||D(a,HTMLVideoElement))return b;yield c.reduce((e,f)=>e.then(()=>L(f,d)).then(g=>{g&&b.appendChild(g)}),Promise.resolve());
+return b})}function la(a,b,d){var c=b.style;if(c){var e=window.getComputedStyle(a);e.cssText?(c.cssText=e.cssText,c.transformOrigin=e.transformOrigin):z(d).forEach(f=>{var g=e.getPropertyValue(f);f==="font-size"&&g.endsWith("px")&&(g=`${Math.floor(parseFloat(g.substring(0,g.length-2)))-.1}px`);D(a,HTMLIFrameElement)&&f==="display"&&g==="inline"&&(g="block");f==="d"&&b.getAttribute("d")&&(g=`path(${b.getAttribute("d")})`);c.setProperty(f,g,e.getPropertyPriority(f))})}}
+function ma(a,b){D(a,HTMLSelectElement)&&(b=Array.from(b.children).find(d=>a.value===d.getAttribute("value")))&&b.setAttribute("selected","")}
+function na(a,b){return u(function*(){var d=a.querySelectorAll?a.querySelectorAll("use"):[];if(d.length===0)return a;var c={};for(var e=0;e<d.length;e++){var f=d[e].getAttribute("xlink:href");if(f){let g=document.querySelector(f);a.querySelector(f)||!g||c[f]||(c[f]=yield L(g,b,!0))}}d=Object.values(c);if(d.length){c=document.createElementNS("http://www.w3.org/1999/xhtml","svg");c.setAttribute("xmlns","http://www.w3.org/1999/xhtml");c.style.position="absolute";c.style.width="0";c.style.height="0";
+c.style.overflow="hidden";c.style.display="none";e=document.createElementNS("http://www.w3.org/1999/xhtml","defs");c.appendChild(e);for(f=0;f<d.length;f++)e.appendChild(d[f]);a.appendChild(c)}return a})}
+function L(a,b,d){return u(function*(){return d||!b.filter||b.filter(a)?Promise.resolve(a).then(c=>ja(c,b)).then(c=>ka(a,c,b)).then(c=>{D(c,Element)&&(la(a,c,b),E(a,c,":before",b),E(a,c,":after",b),D(a,HTMLTextAreaElement)&&(c.textContent=a.value),D(a,HTMLInputElement)&&c.setAttribute("value",a.value),ma(a,c));return c}).then(c=>na(c,b)):null})};const M=/url\((['"]?)([^'"]+?)\1\)/g,oa=/url\([^)]+\)\s*format\((["']?)([^"']+)\1\)/g,pa=/src:\s*(?:url\([^)]+\)\s*format\([^)]+\)[,;]\s*)+/g;function qa(a){var b=[];a.replace(M,(d,c,e)=>{b.push(e);return d});return b.filter(d=>!F(d))}
+function ra(a,b,d,c){return u(function*(){try{let e=d?(new URL(b,d||void 0)).toString():b,f;f=yield I(e,J[K(b).toLowerCase()]||"",c);return a.replace(new RegExp(`(url\\(['"]?)(${b.replace(/([.*+?^${}()|\[\]\/\\])/g,"\\$1")})(['"]?\\))`,"g"),`$1${f}$3`)}catch(e){}return a})}function sa(a,{K:b}){return b?a.replace(pa,d=>{for(;;){let [c,,e]=oa.exec(d)||[];if(!e)return"";if(e===b)return`src: ${c};`}}):a}
+function N(a,b,d){return u(function*(){if(a.search(M)===-1)return a;var c=sa(a,d);return qa(c).reduce((e,f)=>e.then(g=>ra(g,f,b,d)),Promise.resolve(c))})};function O(a,b,d){return u(function*(){var c,e=(c=b.style)==null?void 0:c.getPropertyValue(a);return e?(c=yield N(e,null,d),b.style.setProperty(a,c,b.style.getPropertyPriority(a)),!0):!1})}function ta(a,b){return u(function*(){(yield O("background",a,b))||(yield O("background-image",a,b));(yield O("mask",a,b))||(yield O("-webkit-mask",a,b))||(yield O("mask-image",a,b))||(yield O("-webkit-mask-image",a,b))})}
+function ua(a,b){return u(function*(){var d=D(a,HTMLImageElement);if(d&&!F(a.src)||D(a,SVGImageElement)&&!F(a.href.baseVal)){var c=d?a.src:a.href.baseVal,e=yield I(c,J[K(c).toLowerCase()]||"",b);yield new Promise((f,g)=>{a.onload=f;a.onerror=b.h?(...h)=>{try{f(b.h(...h))}catch(l){g(l)}}:g;a.decode&&(a.decode=f);a.loading==="lazy"&&(a.loading="eager");d?(a.srcset="",a.src=e):a.href.baseVal=e})}})}
+function va(a,b){return u(function*(){var d=w(a.childNodes).map(c=>P(c,b));yield Promise.all(d).then(()=>a)})}function P(a,b){return u(function*(){D(a,Element)&&(yield ta(a,b),yield ua(a,b),yield va(a,b))})};const Q={};function R(a){return u(function*(){var b=Q[a];if(b!=null)return b;b=yield(yield fetch(a)).text();b={url:a,cssText:b};return Q[a]=b})}function S(a,b){return u(function*(){var d=a.cssText,c=/url\(["']?([^"')]+)["']?\)/g,e=(d.match(/url\([^)]+\)/g)||[]).map(f=>u(function*(){var g=f.replace(c,"$1");g.startsWith("https://")||(g=(new URL(g,a.url)).href);return G(g,b.l,({result:h})=>{d=d.replace(f,`url(${h})`);return[f,h]})}));return Promise.all(e).then(()=>d)})}
+function T(a){if(a==null)return[];var b=[];a=a.replace(/(\/\*[\s\S]*?\*\/)/gi,"");for(var d=RegExp("((@.*?keyframes [\\s\\S]*?){([\\s\\S]*?}\\s*?)})","gi");;){var c=d.exec(a);if(c===null)break;b.push(c[0])}a=a.replace(d,"");d=/@import[\s\S]*?url\([^)]*\)[\s\S]*?;/gi;for(c=RegExp("((\\s*?(?:\\/\\*[\\s\\S]*?\\*\\/)?\\s*?@media[\\s\\S]*?){([\\s\\S]*?)}\\s*?})|(([\\s\\S]*?){([\\s\\S]*?)})","gi");;){let e=d.exec(a);if(e===null)if(e=c.exec(a),e===null)break;else d.lastIndex=c.lastIndex;else c.lastIndex=
+d.lastIndex;b.push(e[0])}return b}
+function wa(a,b){return u(function*(){var d=[],c=[];a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach((f,g)=>{if(f.type===CSSRule.IMPORT_RULE){let h=g+1;f=R(f.href).then(l=>S(l,b)).then(l=>T(l).forEach(p=>{try{e.insertRule(p,p.startsWith("@import")?h+=1:e.cssRules.length)}catch(x){}})).catch(()=>{});c.push(f)}})}catch(f){let g=a.find(h=>h.href==null)||document.styleSheets[0];e.href!=null&&c.push(R(e.href).then(h=>S(h,b)).then(h=>T(h).forEach(l=>{g.insertRule(l,g.cssRules.length)})).catch(()=>
+{}))}});return Promise.all(c).then(()=>{a.forEach(e=>{if("cssRules"in e)try{w(e.cssRules||[]).forEach(f=>{d.push(f)})}catch(f){}});return d})})}function xa(a){return a.filter(b=>b.type===CSSRule.FONT_FACE_RULE).filter(b=>b.style.getPropertyValue("src").search(M)!==-1)}function ya(a,b){return u(function*(){if(a.ownerDocument==null)throw Error("Provided element is not within a Document");var d=yield wa(w(a.ownerDocument.styleSheets),b);return xa(d)})}
+function za(a){function b(c){(c.style.fontFamily||getComputedStyle(c).fontFamily).split(",").forEach(e=>{d.add(e.trim().replace(/["']/g,""))});Array.from(c.children).forEach(e=>{e instanceof HTMLElement&&b(e)})}var d=new Set;b(a);return d}function Aa(a,b){return u(function*(){var d=yield ya(a,b),c=za(a);return(yield Promise.all(d.filter(e=>c.has(e.style.fontFamily.trim().replace(/["']/g,""))).map(e=>N(e.cssText,e.parentStyleSheet?e.parentStyleSheet.href:null,b)))).join("\n")})}
+function Ba(a,b){return u(function*(){var d=b.m!=null?b.m:b.A?null:yield Aa(a,b);if(d){let c=document.createElement("style");c.appendChild(document.createTextNode(d));a.firstChild?a.insertBefore(c,a.firstChild):a.appendChild(c)}})};function Ca(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield L(a,b,!0);yield Ba(e,b);yield P(e,b);v(e,b);return yield ca(e,d,c)})}
+function Da(a,b={}){return u(function*(){var {width:d,height:c}=B(a,b),e=yield Ca(a,b);e=yield C(e);var f=document.createElement("canvas"),g=f.getContext("2d"),h=b.I||window.devicePixelRatio||1,l=b.j||d,p=b.i||c;f.width=l*h;f.height=p*h;!b.L&&(f.width>16384||f.height>16384)&&(f.width>16384&&f.height>16384?f.width>f.height?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384):f.width>16384?(f.height*=16384/f.width,f.width=16384):(f.width*=16384/f.height,f.height=16384));
+f.style.width=`${l}`;f.style.height=`${p}`;b.backgroundColor&&(g.fillStyle=b.backgroundColor,g.fillRect(0,0,f.width,f.height));g.drawImage(e,0,0,f.width,f.height);return f})}function Ea(a,b={}){return u(function*(){return(yield Da(a,b)).toDataURL()})};const Fa=["gemini.google.com","corp.google.com","proxy.googlers.com"];function V(a){a=Number(a.replace(/px$/,""));return Number.isFinite(a)?a:0}function W(){return document.body.querySelectorAll('[class*="animate"]').length>0}function X(a,b){var d=document.createElement("canvas");d.width=a;d.height=b;return d.toDataURL("image/png")}const Y=X(1,1);
+function Z(a,b){return u(function*(){var d=Math.max(b?b.width:a.offsetWidth,1),c=Math.max(b?b.height:a.offsetHeight,1),e=HTMLCanvasElement.prototype.toDataURL;b&&(HTMLCanvasElement.prototype.toDataURL=function(f,g){var h;if(h=this.isConnected&&a.contains(this)){{let n=this.getBoundingClientRect();if(n.width===0||n.height===0)h=!1;else if(window.getComputedStyle(this).position==="fixed")h=n.bottom>0&&n.top<b.height&&n.right>0&&n.left<b.width;else{h=a.getBoundingClientRect();var l=n.top-h.top,p=n.left-
+h.left,x=n.right-h.left;h=n.bottom-h.top>b.scrollTop&&l<b.scrollTop+b.height&&x>b.scrollLeft&&p<b.scrollLeft+b.width}}h=!h}return h?"data:,":e.call(this,f,g)});try{let f=window.getComputedStyle(a),g=b?`${V(f.marginTop)-b.scrollTop}px`:void 0,h=b?`${V(f.marginLeft)-b.scrollLeft}px`:void 0,l=`${Math.max(a.offsetWidth,d)}px`,p,x=`${Math.max(a.offsetHeight,c+((p=b==null?void 0:b.scrollTop)!=null?p:0))}px`;return yield Ea(a,Object.assign({},{width:d,height:c,j:d,i:c},b?{style:{width:l,height:x,marginTop:g,
+marginLeft:h,marginBlockStart:g,marginInlineStart:h}}:{},{A:!0,filter:n=>{if(n.tagName==="IMG"){let U=n.getAttribute("src");if(!U||U.trim()===""||n.style.display==="none")return!1}return!0},o:Y,h:()=>Y}))}catch(f){return X(d,c)}finally{HTMLCanvasElement.prototype.toDataURL=e}})}
+function Ga(){return u(function*(){var a=document.body.offsetWidth,b=document.body.offsetHeight,d=document.body.cloneNode(!0);d.querySelectorAll('[class*="animate"]').forEach(c=>{c.classList.remove(...Array.from(c.classList).filter(e=>e.startsWith("animate")))});d.style.width=`${a}px`;d.style.height=`${b}px`;return d})}
+function Ha(a){return u(function*(){var b={width:window.innerWidth||document.documentElement.clientWidth||document.body.offsetWidth,height:window.innerHeight||document.documentElement.clientHeight||document.body.offsetHeight,scrollTop:window.scrollY||document.documentElement.scrollTop||document.body.scrollTop||0,scrollLeft:window.scrollX||document.documentElement.scrollLeft||document.body.scrollLeft||0},d=document.body;if(W()){let c=yield Ga();d=c;document.body.appendChild(c)}b=yield Z(d,b);W()&&
+document.body.removeChild(d);window.parent.postMessage({type:"SEND_SCREENSHOT",image:b,topOffset:0},a.origin)})}function Ia(a){return u(function*(){var b={type:"SEND_SCREENSHOT_FOR_DATA_VISUALIZATION",image:yield Z(document.body),topOffset:0};window.parent.postMessage(b,a.origin)})}window.addEventListener("message",a=>u(function*(){if(Fa.some(d=>a.origin.includes(d))){var b=a.data;b&&(b.type==="MAKE_SCREENSHOT"&&(yield Ha(a)),b.type==="MAKE_SCREENSHOT_FOR_DATA_VISUALIZATION"&&(yield Ia(a)))}}));
+})();</script><script data-bard-client-injected="true">(function() {
+  // Ensure this script is executed only once
+  if (window.firebaseAuthBridgeScriptLoaded) {
+    return;
+  }
+  window.firebaseAuthBridgeScriptLoaded = true;
+
+  let nextTokenPromiseId = 0;
+
+  // Stores { resolve, reject } for ongoing token requests
+  const pendingTokenPromises = {};
+
+  // Listen for messages from the Host Application
+  window.addEventListener('message', function(event) {
+
+    const messageData = event.data;
+
+  if (messageData && messageData.type === 'RESOLVE_NEW_FIREBASE_TOKEN') {
+      const { success, token, error, promiseId } = messageData ?? {};
+      if (pendingTokenPromises[promiseId]) {
+        if (success) {
+          pendingTokenPromises[promiseId].resolve(token);
+        } else {
+          pendingTokenPromises[promiseId].reject(new Error(error || 'Token refresh failed from host.'));
+        }
+        delete pendingTokenPromises[promiseId];
+      }
+    }
+  });
+
+  // Expose a function for the Generated App to request a new Firebase token
+  window.requestNewFirebaseToken = function() {
+    const currentPromiseId = nextTokenPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingTokenPromises[currentPromiseId] = { resolve, reject };
+    });
+    if (window.parent && window.parent !== window) {
+      window.parent.postMessage({
+        type: 'REQUEST_NEW_FIREBASE_TOKEN',
+        promiseId: currentPromiseId
+      }, '*');
+    } else {
+      pendingTokenPromises[currentPromiseId].reject(new Error('No parent window to request token from.'));
+      delete pendingTokenPromises[currentPromiseId];
+    }
+    return promise;
+  };
+})();</script><script data-bard-client-injected="true">
+let realOriginalGetUserMedia = null;
+if (navigator.mediaDevices && navigator.mediaDevices.getUserMedia) {
+  realOriginalGetUserMedia = navigator.mediaDevices.getUserMedia.bind(navigator.mediaDevices);
+}
+
+(function() {
+  if (navigator.mediaDevices && navigator.mediaDevices.__proto__) {
+    try {
+      Object.defineProperty(navigator.mediaDevices.__proto__, 'getUserMedia', {
+        get: function() {
+          return undefined; // Or throw an error
+        },
+        configurable: false
+      });
+    } catch (error) {
+      console.error("Error defining prototype getter:", error);
+    }
+  }
+})();
+
+(function() {
+  const pendingMediaResolvers = {};
+  let nextMediaPromiseId = 0;
+
+  function requestMediaPermissions(constraints) {
+    const mediaPromiseId = nextMediaPromiseId++;
+    const promise = new Promise((resolve, reject) => {
+      pendingMediaResolvers[mediaPromiseId] = (granted) => {
+        delete pendingMediaResolvers[mediaPromiseId];
+        resolve(granted);
+      };
+    });
+
+    window.parent.postMessage({
+      type: 'requestMediaPermission',
+      constraints: constraints,
+      promiseId: mediaPromiseId,
+    }, '*');
+
+    return promise;
+  }
+
+  let originalGetUserMedia = realOriginalGetUserMedia;
+
+  function interceptGetUserMedia() {
+    if (navigator.mediaDevices) {
+      Object.defineProperty(navigator.mediaDevices, 'getUserMedia', {
+        value: function(constraints) {
+          return requestMediaPermissions(constraints).then((granted) => {
+            if (granted) {
+              if (originalGetUserMedia) {
+                return originalGetUserMedia(constraints);
+              } else {
+                throw new Error("Original getUserMedia not available.");
+              }
+            } else {
+              throw new DOMException('Permission denied', 'NotAllowedError');
+            }
+          });
+        },
+        writable: false,
+        configurable: false
+      });
+    }
+  }
+
+  interceptGetUserMedia();
+
+  const observer = new MutationObserver(function(mutationsList, observer) {
+    for (const mutation of mutationsList) {
+      if (mutation.type === 'reconfigured' && mutation.name === 'getUserMedia' && mutation.object === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'attributes' && mutation.attributeName === 'getUserMedia' && mutation.target === navigator.mediaDevices) {
+        interceptGetUserMedia();
+      } else if (mutation.type === 'childList' && mutation.addedNodes) {
+        mutation.addedNodes.forEach(node => {
+          if (node === navigator.mediaDevices) {
+            interceptGetUserMedia();
+          }
+        });
+      }
+    }
+  });
+
+  function interceptSpeechRecognition() {
+    if (!window.SpeechRecognition && !window.webkitSpeechRecognition) {
+      return;
+    }
+
+    const OriginalSpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition;
+
+    const SpeechRecognitionWrapper = function(...args) {
+      const recognizer = new OriginalSpeechRecognition(...args);
+      const originalStart = recognizer.start.bind(recognizer);
+
+      recognizer.start = function() {
+        requestMediaPermissions({ audio: true }).then(granted => {
+          if (granted) {
+            originalStart();
+          } else {
+            const errorEvent = new SpeechRecognitionErrorEvent('error');
+            errorEvent.error = 'not-allowed'; // This is the standard error for permission denial.
+            recognizer.dispatchEvent(errorEvent);
+          }
+        });
+      };
+
+      return recognizer;
+    };
+
+    SpeechRecognitionWrapper.prototype = OriginalSpeechRecognition.prototype;
+    SpeechRecognitionWrapper.prototype.constructor = SpeechRecognitionWrapper;
+
+    if (window.SpeechRecognition) {
+      window.SpeechRecognition = SpeechRecognitionWrapper;
+    }
+    if (window.webkitSpeechRecognition) {
+      window.webkitSpeechRecognition = SpeechRecognitionWrapper;
+    }
+  }
+
+  interceptSpeechRecognition();
+
+  window.addEventListener('message', function(event) {
+    if (event.data) {
+      if (event.data.type === 'resolveMediaPermission') {
+        const { promiseId, granted } = event.data;
+        if (pendingMediaResolvers[promiseId]) {
+          pendingMediaResolvers[promiseId](granted);
+        }
+      }
+    }
+  });
+
+})();</script><script ws-interception-config="{&quot;parentOrigin&quot;:&quot;https://gemini.google.com&quot;,&quot;proxiedDomains&quot;:[]}" data-bard-client-injected="true">(function(){'use strict';var u=typeof Object.defineProperties=="function"?Object.defineProperty:function(b,d,e){if(b==Array.prototype||b==Object.prototype)return b;b[d]=e.value;return b};function v(b){b=["object"==typeof globalThis&&globalThis,b,"object"==typeof window&&window,"object"==typeof self&&self,"object"==typeof global&&global];for(var d=0;d<b.length;++d){var e=b[d];if(e&&e.Math==Math)return e}throw Error("Cannot find global object");}var w=v(this);
+function y(b,d){if(d)a:{var e=w;b=b.split(".");for(var h=0;h<b.length-1;h++){var k=b[h];if(!(k in e))break a;e=e[k]}b=b[b.length-1];h=e[b];d=d(h);d!=h&&d!=null&&u(e,b,{configurable:!0,writable:!0,value:d})}}function z(b){function d(h){return b.next(h)}function e(h){return b.throw(h)}return new Promise(function(h,k){function m(n){n.done?h(n.value):Promise.resolve(n.value).then(d,e).then(m,k)}m(b.next())})}y("globalThis",function(b){return b||w});/*
+
+ Copyright The Closure Library Authors.
+ SPDX-License-Identifier: Apache-2.0
+*/
+function A(b,d){function e(){}e.prototype=d.prototype;b.i=d.prototype;b.prototype=new e;b.prototype.constructor=b;b.h=function(h,k,m){for(var n=Array(arguments.length-2),p=2;p<arguments.length;p++)n[p-2]=arguments[p];return d.prototype[k].apply(h,n)}};function B(b,d,e="*"){function h(a){if(typeof a==="string")return F.encode(a).buffer;if(a instanceof ArrayBuffer)return a.slice(0);if(ArrayBuffer.isView(a))return a.buffer.slice(a.byteOffset,a.byteOffset+a.byteLength);throw Error("Invalid data type");}function k(a){a=h(a);var f={type:"send",data:new Uint8Array(a)},g;(g=r)==null||g.postMessage(f,[a])}function m(){if(!r)throw Error("Data port not captured yet.");r.onmessage=a=>{if(a.data.type==="message"){a=new MessageEvent("message",{data:G.decode(a.data.data)});
+let f;(f=c.onmessage)==null||f.call(c,a);c.dispatchEvent(a)}}}function n(){if(!t)throw Error("Control port not captured yet.");t.onmessage=a=>{switch(a.data.type){case "open":l=1;var f=new Event("open"),g;(g=c.onopen)==null||g.call(c,f);c.dispatchEvent(f);q.forEach(H=>{k(H)});q=[];break;case "close":g=a.data;l=3;g=new CloseEvent("close",{code:g.code,reason:g.reason,wasClean:g.wasClean});(f=c.onclose)==null||f.call(c,g);c.dispatchEvent(g);break;case "error":l=3;f=new Event("error");let x;(x=c.onerror)==
+null||x.call(c,f);c.dispatchEvent(f)}}}function p(a){return z(function*(){var f=new MessageChannel;t=f.port1;var g=new MessageChannel;r=g.port1;n();m();window.parent.postMessage({type:"websocket_open",portOrdering:["control","data"],url:b,protocols:a||[],connectionId:I},e,[f.port2,g.port2])}())}var c=Reflect.construct(EventTarget,[],new.target);c.CONNECTING=0;c.OPEN=1;c.CLOSING=2;c.CLOSED=3;c.url=b;c.binaryType="arraybuffer";c.protocol="";c.extensions="";var l=0,t=null,r=null,q=[],F=new TextEncoder,
+G=new TextDecoder;c.onopen=null;c.onmessage=null;c.onclose=null;c.onerror=null;Object.defineProperty(c,"readyState",{get:()=>l,enumerable:!0,configurable:!0});Object.defineProperty(c,"bufferedAmount",{get:()=>{var a=0;q.forEach(f=>{a+=typeof f==="string"?f.length:f.byteLength});return a},enumerable:!0,configurable:!0});var I=function(){var a;return((a=globalThis.crypto)==null?0:a.randomUUID)?globalThis.crypto.randomUUID():"xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g,f=>{var g=Math.random()*
+16|0;return(f==="x"?g:g&3|8).toString(16)})}();c.send=a=>{if(l===1)a instanceof Blob?a.arrayBuffer().then(f=>{k(f)}):k(a);else if(l===0)if(typeof a==="string")q.push(a);else if(a instanceof ArrayBuffer||ArrayBuffer.isView(a))q.push(h(a));else throw Error("Sending Blob is not supported before the connection is open.");else console.debug("WebSocket send called in CLOSING or CLOSED state; ignored.")};c.close=(a=1E3,f="")=>{if(l!==2&&l!==3){l=2;a={type:"close",code:a,reason:f,wasClean:a===1E3};var g;
+(g=t)==null||g.postMessage(a)}};Promise.resolve().then(()=>p(d));return c}A(B,EventTarget);var C=document.currentScript,D=C==null?void 0:C.getAttribute("ws-interception-config");if(!D)throw Error("WebSocket Interceptor: Missing ws-interception-config attribute in the script tag.");var E=JSON.parse(D);if(!E.parentOrigin||typeof E.parentOrigin!=="string")throw Error("WebSocket Interceptor: Invalid parentOrigin in ws-interception-config");
+(function(b){var d=Object.getOwnPropertyDescriptor(window,"WebSocket");if(!d||d.writable||d.configurable)d=Object.assign(function(e,h){try{let k=(new URL(e)).hostname;if(b.proxiedDomains.some(m=>k===m||k.endsWith(`.${m}`)))return new B(e,h,b.parentOrigin)}catch(k){throw window.parent.postMessage({type:"websocket_blocked",url:e,reason:"blocked_invalid_url"},b.parentOrigin),new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");}window.parent.postMessage({type:"websocket_blocked",
+url:e,reason:"blocked_domain_not_allowlisted"},b.parentOrigin);throw new DOMException(`WebSocket connection to '${e}' is not allowed in Canvas.`,"SecurityError");},{CONNECTING:0,OPEN:1,CLOSING:2,CLOSED:3}),Object.defineProperty(window,"WebSocket",{value:d,writable:!1,configurable:!1})})({proxiedDomains:E.proxiedDomains||[],parentOrigin:E.parentOrigin});}).call(this);
+</script><script data-bard-client-injected="true">((function(modelInformation) {
+  const originalFetch = window.fetch;
+  // TODO: b/421908508 - Move these out of the script and match all generative AI model calls.
+  let googleLlmBaseApiUrls = [
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':streamGenerateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.textModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageEditModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.imageTransformModelName + ':generateContent',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predict',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.videoModelName + ':predictLongRunning',
+    'https://generativelanguage.googleapis.com/v1beta/models/' + modelInformation.ttsModelName + ':generateContent',
+  ];
+  modelInformation.deprecatedTextModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+    );
+  });
+  modelInformation.deprecatedImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predict',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':predictLongRunning',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedGenerateImageModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+  modelInformation.deprecatedImageTransformModelNames.forEach((modelName) => {
+    googleLlmBaseApiUrls.push(
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':generateContent',
+      'https://generativelanguage.googleapis.com/v1beta/models/' + modelName + ':streamGenerateContent',
+    );
+  });
+
+  const pendingFetchResolvers = {};
+  let nextPromiseId = 0;
+
+  function handleStringInput(input, optionsArgument) {
+    const actualUrl = input;
+    const fetchCallArgs = [actualUrl, optionsArgument];
+    const effectiveOptions = optionsArgument || {};
+    const bodyForApiKeyCheck = effectiveOptions.body;
+    const bodyForPostMessage = effectiveOptions.body;
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  function handleRequestInput(input, optionsArgument) {
+    const actualUrl = input.url;
+    const fetchCallArgs = [input, optionsArgument];
+    const effectiveOptions = { method: input.method, headers: new Headers(input.headers) };
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (optionsArgument) {
+      if (optionsArgument.method) effectiveOptions.method = optionsArgument.method;
+      if (optionsArgument.headers) effectiveOptions.headers = new Headers(optionsArgument.headers);
+      if ('body' in optionsArgument) {
+        bodyForApiKeyCheck = optionsArgument.body;
+        bodyForPostMessage = optionsArgument.body;
+      } else {
+        bodyForApiKeyCheck = undefined;
+        bodyForPostMessage = input.body;
+      }
+    } else {
+      bodyForApiKeyCheck = undefined;
+      bodyForPostMessage = input.body;
+    }
+    return { actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage };
+  }
+
+  window.fetch = function(input, optionsArgument) {
+    let actualUrl;
+    let fetchCallArgs;
+    let effectiveOptions = {};
+    let bodyForApiKeyCheck;
+    let bodyForPostMessage;
+
+    if (typeof input === 'string') {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleStringInput(input, optionsArgument));
+    } else if (input instanceof Request) {
+      ({actualUrl, fetchCallArgs, effectiveOptions, bodyForApiKeyCheck, bodyForPostMessage} = handleRequestInput(input, optionsArgument));
+    } else {
+      return originalFetch.apply(window, [input, optionsArgument]);
+    }
+
+    effectiveOptions.method = effectiveOptions.method || 'GET';
+    if (!effectiveOptions.headers) {
+      effectiveOptions.headers = new Headers();
+    }
+
+
+    if (typeof actualUrl === 'string' && googleLlmBaseApiUrls.some((url) => actualUrl.startsWith(url))) {
+      let apiKeyIsNull = true;
+
+      const regex = new RegExp("models/([^:]+)");
+      const modelNameMatch = actualUrl.match(regex);
+      const modelName = modelNameMatch ? modelNameMatch[1] : 'unspecified';
+
+
+      try {
+        const urlObject = new URL(actualUrl);  // Use URL object for robust parsing
+        const apiKeyParam = urlObject.searchParams.get('key');
+        if (apiKeyParam) {
+          apiKeyIsNull = false;
+        }
+      } catch (e) {
+        // Continue checks even if URL parsing fails
+      }
+
+      if (apiKeyIsNull && effectiveOptions.headers) {
+        const h = new Headers(effectiveOptions.headers);
+        const apiKeyHeaderValue = h.get('X-API-Key') || h.get('x-api-key');
+        if (apiKeyHeaderValue) {
+          apiKeyIsNull = false;
+          return originalFetch.apply(window, fetchCallArgs);
+        }
+      }
+
+      if (apiKeyIsNull && effectiveOptions.method && ['POST', 'PUT', 'PATCH'].includes(effectiveOptions.method.toUpperCase()) && typeof bodyForApiKeyCheck === 'string') {
+        try {
+          const bodyData = JSON.parse(bodyForApiKeyCheck);
+          if (bodyData && bodyData.apiKey) {
+            apiKeyIsNull = false;
+            return originalFetch.apply(window, fetchCallArgs);
+          }
+        } catch (e) {
+          // Ignore JSON parsing errors
+        }
+      }
+
+      if(apiKeyIsNull) {
+        const promiseId = nextPromiseId++;
+        const promise = new Promise((resolve) => {
+          pendingFetchResolvers[promiseId] = (resolvedResponse) => {
+            delete pendingFetchResolvers[promiseId];
+            resolve(resolvedResponse);
+          };
+        });
+
+        let serializedBodyForPostMessage;
+        if (typeof bodyForPostMessage === 'string' || bodyForPostMessage == null) {
+            serializedBodyForPostMessage = bodyForPostMessage;
+        } else if (bodyForPostMessage instanceof ReadableStream) {
+            serializedBodyForPostMessage = null;
+        } else {
+            try {
+                serializedBodyForPostMessage = JSON.stringify(bodyForPostMessage);
+            } catch (e) {
+                serializedBodyForPostMessage = null;
+            }
+        }
+
+        const messageOptions = {
+            method: effectiveOptions.method,
+            headers: Object.fromEntries(new Headers(effectiveOptions.headers).entries()),
+            body: serializedBodyForPostMessage
+        };
+
+        window.parent.postMessage({
+          type: 'requestFetch',
+          url: actualUrl,
+          modelName: modelName,
+          options: messageOptions,
+          promiseId: promiseId,
+        }, '*');
+
+        return promise;
+      }
+      return originalFetch.apply(window, fetchCallArgs);
+    }
+    return originalFetch.apply(window, fetchCallArgs);
+  };
+
+  window.addEventListener('message', function(event) {
+    if (event.data && event.data.type === 'resolveFetch') {
+      const { promiseId, response } = event.data;
+      if (pendingFetchResolvers[promiseId]) {
+        try {
+          const reconstructedResponse = new Response(response.body, {
+            status: response.status,
+            statusText: response.statusText,
+            headers: new Headers(response.headers),
+          });
+          pendingFetchResolvers[promiseId](reconstructedResponse);
+        } catch (error) {
+          pendingFetchResolvers[promiseId](new Response(null, { status: 500, statusText: "Interceptor Response Reconstruction Error" }));
+        }
+      }
+    }
+  });
+
+}))({"textModelName":"gemini-3-flash-preview","imageModelName":"imagen-4.0-generate-001","imageEditModelName":"gemini-3.1-flash-image","imageTransformModelName":"gemini-3-pro-image","videoModelName":"veo-2.0-generate-001","ttsModelName":"gemini-2.5-flash-preview-tts","deprecatedTextModelNames":["gemini-2.0-flash","gemini-2.5-flash","gemini-2.5-flash-preview-04-17","gemini-2.5-flash-preview-05-20","gemini-2.5-flash-preview-09-2025"],"deprecatedImageModelNames":["imagen-3.0-generate-001","imagen-3.0-generate-002"],"deprecatedGenerateImageModelNames":["gemini-2.5-flash-image-preview","gemini-2.5-flash-image","gemini-3.1-flash-image-preview"],"deprecatedImageTransformModelNames":["gemini-3-pro-image-preview-11-2025"]})</script><script data-bard-client-injected="true">(function() {
+  const OVERLAY_SELECTOR =
+    'dialog[open], [role="dialog"], [role="alertdialog"], [role="menu"], [role="listbox"], [role="combobox"]';
+
+  function isVisibleOverlay(element) {
+    if (element.closest('[hidden], [aria-hidden="true"], [inert]')) {
+      return false;
+    }
+    if (window.getComputedStyle(element).visibility === 'hidden') {
+      return false;
+    }
+    for (let cur = element; cur; cur = cur.parentElement) {
+      if (window.getComputedStyle(cur).display === 'none') {
+        return false;
+      }
+    }
+    return true;
+  }
+
+  function hasOpenOverlay() {
+    const candidates = document.querySelectorAll(OVERLAY_SELECTOR);
+    for (let i = 0; i < candidates.length; i++) {
+      if (isVisibleOverlay(candidates[i])) {
+        return true;
+      }
+    }
+    try {
+      if (document.querySelector('[popover]:popover-open')) {
+        return true;
+      }
+    } catch (e) {
+      // Ignore engines that do not support :popover-open.
+    }
+    return false;
+  }
+
+  function isNonEmptySearchInput(target) {
+    return (
+      Boolean(target) &&
+      target.tagName === 'INPUT' &&
+      typeof target.type === 'string' &&
+      target.type.toLowerCase() === 'search' &&
+      typeof target.value === 'string' &&
+      target.value.length > 0
+    );
+  }
+
+  function shouldIgnoreEscape(event) {
+    return (
+      event.key !== 'Escape' ||
+      event.altKey ||
+      event.ctrlKey ||
+      event.metaKey ||
+      event.shiftKey ||
+      event.isComposing ||
+      event.repeat ||
+      event.keyCode === 229 ||
+      isNonEmptySearchInput(event.target)
+    );
+  }
+
+  let shouldIgnoreCaptureState = false;
+
+  window.addEventListener(
+    'keydown',
+    function(event) {
+      if (event.key === 'Escape') {
+        shouldIgnoreCaptureState =
+          hasOpenOverlay() || isNonEmptySearchInput(event.target);
+      }
+    },
+    {capture: true},
+  );
+
+  window.addEventListener('keydown', function(event) {
+    if (
+      shouldIgnoreEscape(event) ||
+      event.defaultPrevented ||
+      shouldIgnoreCaptureState
+    ) {
+      return;
+    }
+    const wasBlockedOnCapture = shouldIgnoreCaptureState;
+    queueMicrotask(function() {
+      if (event.defaultPrevented || wasBlockedOnCapture) {
+        return;
+      }
+      if (window.parent && window.parent !== window) {
+        window.parent.postMessage({'type': 'escapeKey'}, '*');
+      }
+    });
+  });
+})();</script><script data-bard-client-injected="true">(function() {
+  function normalizeSlug(str) {
+    try {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^p{L}p{N}s_-]/gu, '')
+        .replace(/s+/g, '-');
+    } catch (e) {
+      return str
+        .trim()
+        .toLowerCase()
+        .replace(/[^a-z0-9s_-]/g, '')
+        .replace(/s+/g, '-');
+    }
+  }
+
+  function findTargetElement(hash) {
+    if (!hash || hash === '#') {
+      return null;
+    }
+    const rawId = hash.startsWith('#') ? hash.slice(1) : hash;
+    let decodedId = rawId;
+    try {
+      decodedId = decodeURIComponent(rawId);
+    } catch (e) {
+      // Ignore URI malformed errors.
+    }
+
+    // 1. Direct ID match (raw and decoded).
+    let target = document.getElementById(rawId) || document.getElementById(decodedId);
+    if (target) {
+      return target;
+    }
+
+    // 2. Name attribute match (<a name="...">).
+    try {
+      if (typeof CSS !== 'undefined' && CSS.escape) {
+        target =
+          document.querySelector('[name="' + CSS.escape(rawId) + '"]') ||
+          document.querySelector('[name="' + CSS.escape(decodedId) + '"]');
+      } else {
+        const namedElements = document.getElementsByName(rawId);
+        if (namedElements && namedElements.length > 0) {
+          return namedElements[0];
+        }
+      }
+    } catch (e) {
+      // Ignore querySelector syntax errors.
+    }
+    if (target) {
+      return target;
+    }
+
+    // 3. Match heading text by slug (for Markdown TOCs where headings lack explicit IDs).
+    const targetSlug = normalizeSlug(decodedId);
+    if (targetSlug) {
+      for (const heading of document.querySelectorAll('h1, h2, h3, h4, h5, h6')) {
+        if (normalizeSlug(heading.textContent || '') === targetSlug) {
+          return heading;
+        }
+      }
+    }
+
+    return null;
+  }
+
+  document.addEventListener('click', function(event) {
+    const target = event.target;
+    const anchor = target && typeof target.closest === 'function' ? target.closest('a') : null;
+    if (!anchor) {
+      return;
+    }
+
+    const href = anchor.getAttribute('href');
+    if (
+      !href ||
+      href.trim().toLowerCase().startsWith('javascript:') ||
+      anchor.hasAttribute('download')
+    ) {
+      return;
+    }
+
+    // Check if the link is an in-page hash / anchor link.
+    if (href.startsWith('#')) {
+      event.preventDefault();
+      const targetElement = findTargetElement(href);
+      if (targetElement) {
+        targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+      }
+      return;
+    }
+
+    // Check if the URL has the same origin/pathname but with a hash.
+    try {
+      const url = new URL(anchor.href, window.location.href);
+      if (
+        url.hash &&
+        url.origin === window.location.origin &&
+        url.pathname === window.location.pathname
+      ) {
+        event.preventDefault();
+        const targetElement = findTargetElement(url.hash);
+        if (targetElement) {
+          targetElement.scrollIntoView({behavior: 'smooth', block: 'start'});
+        }
+        return;
+      }
+    } catch (e) {
+      // Fall through if URL parsing fails.
+    }
+
+    // For all external or full navigation links, prevent iframe-level navigation
+    // (which breaks in AGSA WebView or sandboxed iframes) and ensure they open
+    // safely in a new tab/window.
+    if (anchor.target !== '_blank') {
+      event.preventDefault();
+      window.open(anchor.href, '_blank', 'noopener,noreferrer');
+    }
+  }, {capture: true});
+})();</script><script data-bard-client-injected="true">(function(){'use strict';function a(){window.parent.postMessage({type:"interaction"},"*")}window.addEventListener("click",a,{capture:!0,passive:!0});window.addEventListener("touchstart",a,{capture:!0,passive:!0});window.addEventListener("keydown",a,{capture:!0,passive:!0});}).call(this);
+</script><script data-bard-client-injected="true">(function() {
+  const originalConsoleLog = console.log;
+  const originalConsoleError = console.error;
+
+    /**
+   * Normalizes an error event or a promise rejection reason into a structured error object.
+   * @param {*} errorEventOrReason The error object or reason.
+   * @return {object} Structured error data { message, name, stack }.
+   */
+  function getErrorObject(errorEventOrReason) {
+    if (errorEventOrReason instanceof Error) {
+      return {
+        message: errorEventOrReason.message,
+        name: errorEventOrReason.name,
+        stack: errorEventOrReason.stack,
+      };
+    }
+    // Fallback for non-Error objects.
+    try {
+      return {
+        message: JSON.stringify(errorEventOrReason),
+        name: 'UnknownErrorType',
+        stack: null,
+      };
+    } catch (e) {
+      return {
+        message: String(errorEventOrReason),
+        name: 'UnknownErrorTypeNonStringifiable',
+        stack: null,
+      };
+    }
+  }
+
+  /**
+   * Converts an array of arguments (from log/error) into a single string.
+   * Handles Error objects specially to include their message and stack.
+   * @param {Array<*>} args - Arguments passed to console methods.
+   * @return {string} A string representation of the arguments.
+   */
+  function stringifyArgs(args) {
+    return args
+      .map((arg) => {
+        if (arg instanceof Error) {
+          const {message, stack} = arg;
+          return `Error: ${message}${stack ? ('\nStack: ' + stack) : ''}`;
+        }
+        if (typeof arg === 'object' && arg !== null) {
+          try {
+            return JSON.stringify(arg);
+          } catch (error) {
+            return '[Circular Object]';
+          }
+        } else {
+          return String(arg);
+        }
+      })
+      .join(' ');
+  }
+
+  console.log = function(...args) {
+    const logString = stringifyArgs(args);
+    window.parent.postMessage({ type: 'log', message: logString }, '*');
+    originalConsoleLog.apply(console, args);
+  };
+
+  console.error = function(...args) {
+    let errorData;
+    if (args.length > 0 && args[0] instanceof Error) {
+      const err = args[0];
+      // If the first arg is an Error, capture its details.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        ...getErrorObject(err),
+        rawArgsString: stringifyArgs(args.slice(1)),
+        timestamp: new Date().toISOString(),
+      };
+    } else {
+      // If not an Error object, treat all args as a general error message.
+      errorData = {
+        type: 'error',
+        source: 'CONSOLE_ERROR',
+        message: stringifyArgs(args),
+        name: 'ConsoleLoggedError',
+        stack: null,
+        timestamp: new Date().toISOString(),
+      };
+    }
+    window.parent.postMessage(errorData, '*');
+    originalConsoleError.apply(console, args);
+  };
+
+  // Listen for global unhandled synchronous errors.
+  window.addEventListener('error', function(event) {
+    const errorDetails = event.error ? getErrorObject(event.error) : {
+      message: event.message,
+      name: 'GlobalError',
+      stack: null,
+      filename: event.filename,
+      lineno: event.lineno,
+      colno: event.colno,
+    };
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'global',
+      ...errorDetails,
+      message: errorDetails.message || event.message,
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+  // Listen for unhandled promise rejections (asynchronous errors).
+  window.addEventListener('unhandledrejection', function(event) {
+    const errorDetails = getErrorObject(event.reason);
+
+    window.parent.postMessage({
+      type: 'error',
+      source: 'unhandledrejection',
+      ...errorDetails,
+      message: errorDetails.message || 'Unhandled Promise Rejection',
+      timestamp: new Date().toISOString(),
+    }, '*');
+  });
+
+})();</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>منصة تحليل المباريات - الاتحاد الرياضي الأزموري للسيدات</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js" crossorigin="anonymous"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js" crossorigin="anonymous"></script>
+  <style>
+    :root {
+      --club-primary: #531320;
+      --club-primary-dark: #380b14;
+      --club-cream: #EFE2C6;
+      --club-gold: #D4AF37;
+      --bg-dark: #14070a;
+    }
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      background-color: var(--bg-dark);
+      color: #f8f5f0;
+      overflow-x: hidden;
+    }
+
+    .club-gradient {
+      background: linear-gradient(135deg, var(--club-primary) 0%, var(--club-primary-dark) 100%);
+    }
+
+    .cream-text { color: var(--club-cream); }
+    .cream-bg { background-color: var(--club-cream); color: var(--club-primary-dark); }
+    .cream-border { border-color: rgba(239, 226, 198, 0.25); }
+
+    .glass-card {
+      background: rgba(56, 11, 20, 0.55);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(239, 226, 198, 0.18);
+    }
+
+    /* تنسيق الملعب والسبورة التكتيكية */
+    .pitch-container {
+      background: radial-gradient(circle at center, #1e5631 0%, #143d22 100%);
+      border: 3px solid var(--club-cream);
+      position: relative;
+      user-select: none;
+      touch-action: none;
+      overflow: hidden;
+      box-shadow: inset 0 0 40px rgba(0, 0, 0, 0.45);
+    }
+
+    .player-token {
+      width: 38px;
+      height: 38px;
+      border-radius: 9999px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 800;
+      font-size: 13px;
+      cursor: grab;
+      position: absolute;
+      transform: translate(-50%, -50%);
+      box-shadow: 0 4px 10px rgba(0,0,0,0.6);
+      transition: transform 0.08s ease, box-shadow 0.15s ease;
+      z-index: 20;
+      border: 2px solid var(--club-cream);
+    }
+
+    @media (max-width: 640px) {
+      .player-token {
+        width: 32px;
+        height: 32px;
+        font-size: 11px;
+      }
+    }
+
+    .player-token:active {
+      cursor: grabbing;
+      transform: translate(-50%, -50%) scale(1.12);
+      z-index: 30;
+    }
+
+    .player-home {
+      background-color: var(--club-primary);
+      color: var(--club-cream);
+    }
+
+    .player-away {
+      background-color: #f8fafc;
+      color: #0f172a;
+      border-color: #334155;
+    }
+
+    .ball-token {
+      width: 22px;
+      height: 22px;
+      border-radius: 9999px;
+      background: radial-gradient(circle at 30% 30%, #ffffff, #cbd5e1);
+      border: 2px solid #0f172a;
+      position: absolute;
+      transform: translate(-50%, -50%);
+      cursor: grab;
+      z-index: 25;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.7);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+    }
+
+    .player-label-tag {
+      position: absolute;
+      top: 105%;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(20, 7, 10, 0.88);
+      color: var(--club-cream);
+      font-size: 10px;
+      padding: 1px 6px;
+      border-radius: 4px;
+      white-space: nowrap;
+      pointer-events: none;
+      border: 1px solid rgba(239, 226, 198, 0.25);
+    }
+
+    /* وضع ملء الشاشة المدمج */
+    .board-standalone-mode {
+      position: fixed !important;
+      inset: 0 !important;
+      z-index: 100 !important;
+      background-color: #14070a !important;
+      padding: 12px !important;
+      display: flex !important;
+      flex-direction: column !important;
+      justify-content: space-between !important;
+      overflow-y: auto !important;
+    }
+
+    .board-standalone-mode #tactical-pitch {
+      max-width: 94vw !important;
+      height: 70vh !important;
+      margin: auto !important;
+    }
+
+    @media print {
+      body * { visibility: hidden; }
+      #poster-export-area, #poster-export-area * { visibility: visible; }
+      #poster-export-area {
+        position: fixed;
+        left: 0;
+        top: 0;
+        width: 100%;
+        background: var(--club-primary-dark) !important;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+<style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.top-0{top:0px}.bottom-5{bottom:1.25rem}.left-1\/2{left:50%}.z-10{z-index:10}.z-40{z-index:40}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-2{margin-bottom:0.5rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mt-1{margin-top:0.25rem}.mt-3{margin-top:0.75rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-12{height:3rem}.h-14{height:3.5rem}.h-8{height:2rem}.h-\[380px\]{height:380px}.h-full{height:100%}.h-10{height:2.5rem}.min-h-screen{min-height:100vh}.w-12{width:3rem}.w-14{width:3.5rem}.w-8{width:2rem}.w-full{width:100%}.max-w-4xl{max-width:56rem}.max-w-7xl{max-width:80rem}.max-w-\[1050px\]{max-width:1050px}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.whitespace-nowrap{white-space:nowrap}.whitespace-pre-line{white-space:pre-line}.rounded-2xl{border-radius:1rem}.rounded-3xl{border-radius:1.5rem}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:0.75rem}.rounded-lg{border-radius:0.5rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-\[\#EFE2C6\]{--tw-border-opacity:1;border-color:rgb(239 226 198 / var(--tw-border-opacity, 1))}.border-\[\#EFE2C6\]\/20{border-color:rgb(239 226 198 / 0.2)}.border-\[\#EFE2C6\]\/25{border-color:rgb(239 226 198 / 0.25)}.border-\[\#EFE2C6\]\/30{border-color:rgb(239 226 198 / 0.3)}.border-\[\#EFE2C6\]\/40{border-color:rgb(239 226 198 / 0.4)}.bg-\[\#380b14\]{--tw-bg-opacity:1;background-color:rgb(56 11 20 / var(--tw-bg-opacity, 1))}.bg-amber-600\/90{background-color:rgb(217 119 6 / 0.9)}.bg-black\/30{background-color:rgb(0 0 0 / 0.3)}.bg-black\/35{background-color:rgb(0 0 0 / 0.35)}.bg-black\/40{background-color:rgb(0 0 0 / 0.4)}.bg-black\/60{background-color:rgb(0 0 0 / 0.6)}.bg-emerald-700{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.bg-rose-700{--tw-bg-opacity:1;background-color:rgb(190 18 60 / var(--tw-bg-opacity, 1))}.bg-rose-900\/70{background-color:rgb(136 19 55 / 0.7)}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-\[\#EFE2C6\]{--tw-bg-opacity:1;background-color:rgb(239 226 198 / var(--tw-bg-opacity, 1))}.bg-black\/80{background-color:rgb(0 0 0 / 0.8)}.object-cover{object-fit:cover}.p-2\.5{padding:0.625rem}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-5{padding:1.25rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.pb-2{padding-bottom:0.5rem}.pb-3{padding-bottom:0.75rem}.pb-4{padding-bottom:1rem}.pt-2{padding-top:0.5rem}.text-left{text-align:left}.text-center{text-align:center}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[10px\]{font-size:10px}.text-\[11px\]{font-size:11px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.text-xs{font-size:0.75rem;line-height:1rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.text-\[\#EFE2C6\]{--tw-text-opacity:1;color:rgb(239 226 198 / var(--tw-text-opacity, 1))}.text-\[\#EFE2C6\]\/75{color:rgb(239 226 198 / 0.75)}.text-\[\#EFE2C6\]\/80{color:rgb(239 226 198 / 0.8)}.text-\[\#EFE2C6\]\/90{color:rgb(239 226 198 / 0.9)}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-rose-200{--tw-text-opacity:1;color:rgb(254 205 211 / var(--tw-text-opacity, 1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252 / var(--tw-text-opacity, 1))}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-\[\#380b14\]{--tw-text-opacity:1;color:rgb(56 11 20 / var(--tw-text-opacity, 1))}.accent-\[\#EFE2C6\]{accent-color:#EFE2C6}.opacity-0{opacity:0}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-amber-500:hover{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-600:hover{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-600:hover{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-800:hover{--tw-bg-opacity:1;background-color:rgb(159 18 57 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:opacity-90:hover{opacity:0.9}.group:hover .group-hover\:opacity-100{opacity:1}@media (min-width: 640px){.sm\:h-14{height:3.5rem}.sm\:h-\[500px\]{height:500px}.sm\:w-14{width:3.5rem}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:gap-2{gap:0.5rem}.sm\:p-5{padding:1.25rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}}@media (min-width: 768px){.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}}</style><style>*, ::before, ::after{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }::backdrop{--tw-border-spacing-x:0;--tw-border-spacing-y:0;--tw-translate-x:0;--tw-translate-y:0;--tw-rotate:0;--tw-skew-x:0;--tw-skew-y:0;--tw-scale-x:1;--tw-scale-y:1;--tw-pan-x: ;--tw-pan-y: ;--tw-pinch-zoom: ;--tw-scroll-snap-strictness:proximity;--tw-gradient-from-position: ;--tw-gradient-via-position: ;--tw-gradient-to-position: ;--tw-ordinal: ;--tw-slashed-zero: ;--tw-numeric-figure: ;--tw-numeric-spacing: ;--tw-numeric-fraction: ;--tw-ring-inset: ;--tw-ring-offset-width:0px;--tw-ring-offset-color:#fff;--tw-ring-color:rgb(59 130 246 / 0.5);--tw-ring-offset-shadow:0 0 #0000;--tw-ring-shadow:0 0 #0000;--tw-shadow:0 0 #0000;--tw-shadow-colored:0 0 #0000;--tw-blur: ;--tw-brightness: ;--tw-contrast: ;--tw-grayscale: ;--tw-hue-rotate: ;--tw-invert: ;--tw-saturate: ;--tw-sepia: ;--tw-drop-shadow: ;--tw-backdrop-blur: ;--tw-backdrop-brightness: ;--tw-backdrop-contrast: ;--tw-backdrop-grayscale: ;--tw-backdrop-hue-rotate: ;--tw-backdrop-invert: ;--tw-backdrop-opacity: ;--tw-backdrop-saturate: ;--tw-backdrop-sepia: ;--tw-contain-size: ;--tw-contain-layout: ;--tw-contain-paint: ;--tw-contain-style: }/* ! tailwindcss v3.4.17 | MIT License | https://tailwindcss.com */*,::after,::before{box-sizing:border-box;border-width:0;border-style:solid;border-color:#e5e7eb}::after,::before{--tw-content:''}:host,html{line-height:1.5;-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;font-family:ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";font-feature-settings:normal;font-variation-settings:normal;-webkit-tap-highlight-color:transparent}body{margin:0;line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,pre,samp{font-family:ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;font-feature-settings:normal;font-variation-settings:normal;font-size:1em}small{font-size:80%}sub,sup{font-size:75%;line-height:0;position:relative;vertical-align:baseline}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}button,input,optgroup,select,textarea{font-family:inherit;font-feature-settings:inherit;font-variation-settings:inherit;font-size:100%;font-weight:inherit;line-height:inherit;letter-spacing:inherit;color:inherit;margin:0;padding:0}button,select{text-transform:none}button,input:where([type=button]),input:where([type=reset]),input:where([type=submit]){-webkit-appearance:button;background-color:transparent;background-image:none}:-moz-focusring{outline:auto}:-moz-ui-invalid{box-shadow:none}progress{vertical-align:baseline}::-webkit-inner-spin-button,::-webkit-outer-spin-button{height:auto}[type=search]{-webkit-appearance:textfield;outline-offset:-2px}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-file-upload-button{-webkit-appearance:button;font:inherit}summary{display:list-item}blockquote,dd,dl,figure,h1,h2,h3,h4,h5,h6,hr,p,pre{margin:0}fieldset{margin:0;padding:0}legend{padding:0}menu,ol,ul{list-style:none;margin:0;padding:0}dialog{padding:0}textarea{resize:vertical}input::placeholder,textarea::placeholder{opacity:1;color:#9ca3af}[role=button],button{cursor:pointer}:disabled{cursor:default}audio,canvas,embed,iframe,img,object,svg,video{display:block;vertical-align:middle}img,video{max-width:100%;height:auto}[hidden]:where(:not([hidden=until-found])){display:none}.pointer-events-none{pointer-events:none}.fixed{position:fixed}.absolute{position:absolute}.relative{position:relative}.sticky{position:sticky}.inset-0{inset:0px}.top-0{top:0px}.bottom-5{bottom:1.25rem}.left-1\/2{left:50%}.z-40{z-index:40}.z-10{z-index:10}.z-50{z-index:50}.mx-auto{margin-left:auto;margin-right:auto}.mb-1{margin-bottom:0.25rem}.mb-3{margin-bottom:0.75rem}.mb-4{margin-bottom:1rem}.mt-3{margin-top:0.75rem}.mb-2{margin-bottom:0.5rem}.mt-1{margin-top:0.25rem}.block{display:block}.inline-block{display:inline-block}.flex{display:flex}.grid{display:grid}.hidden{display:none}.h-12{height:3rem}.h-8{height:2rem}.h-full{height:100%}.h-14{height:3.5rem}.h-\[380px\]{height:380px}.h-10{height:2.5rem}.min-h-screen{min-height:100vh}.w-12{width:3rem}.w-8{width:2rem}.w-full{width:100%}.w-14{width:3.5rem}.max-w-7xl{max-width:80rem}.max-w-4xl{max-width:56rem}.max-w-\[1050px\]{max-width:1050px}.max-w-sm{max-width:24rem}.flex-1{flex:1 1 0%}.-translate-x-1\/2{--tw-translate-x:-50%;transform:translate(var(--tw-translate-x), var(--tw-translate-y)) rotate(var(--tw-rotate)) skewX(var(--tw-skew-x)) skewY(var(--tw-skew-y)) scaleX(var(--tw-scale-x)) scaleY(var(--tw-scale-y))}.cursor-pointer{cursor:pointer}.grid-cols-1{grid-template-columns:repeat(1, minmax(0, 1fr))}.grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.flex-col{flex-direction:column}.flex-wrap{flex-wrap:wrap}.items-center{align-items:center}.justify-end{justify-content:flex-end}.justify-center{justify-content:center}.justify-between{justify-content:space-between}.gap-1{gap:0.25rem}.gap-1\.5{gap:0.375rem}.gap-2{gap:0.5rem}.gap-3{gap:0.75rem}.gap-4{gap:1rem}.space-y-5 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.25rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.25rem * var(--tw-space-y-reverse))}.space-y-3 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(0.75rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(0.75rem * var(--tw-space-y-reverse))}.space-y-4 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1rem * var(--tw-space-y-reverse))}.space-y-6 > :not([hidden]) ~ :not([hidden]){--tw-space-y-reverse:0;margin-top:calc(1.5rem * calc(1 - var(--tw-space-y-reverse)));margin-bottom:calc(1.5rem * var(--tw-space-y-reverse))}.overflow-hidden{overflow:hidden}.overflow-x-auto{overflow-x:auto}.whitespace-nowrap{white-space:nowrap}.whitespace-pre-line{white-space:pre-line}.rounded-2xl{border-radius:1rem}.rounded-full{border-radius:9999px}.rounded-xl{border-radius:0.75rem}.rounded-3xl{border-radius:1.5rem}.rounded-lg{border-radius:0.5rem}.border{border-width:1px}.border-2{border-width:2px}.border-b{border-bottom-width:1px}.border-\[\#EFE2C6\]{--tw-border-opacity:1;border-color:rgb(239 226 198 / var(--tw-border-opacity, 1))}.border-\[\#EFE2C6\]\/20{border-color:rgb(239 226 198 / 0.2)}.border-\[\#EFE2C6\]\/25{border-color:rgb(239 226 198 / 0.25)}.border-\[\#EFE2C6\]\/30{border-color:rgb(239 226 198 / 0.3)}.border-\[\#EFE2C6\]\/40{border-color:rgb(239 226 198 / 0.4)}.bg-\[\#380b14\]{--tw-bg-opacity:1;background-color:rgb(56 11 20 / var(--tw-bg-opacity, 1))}.bg-amber-600\/90{background-color:rgb(217 119 6 / 0.9)}.bg-black\/30{background-color:rgb(0 0 0 / 0.3)}.bg-black\/40{background-color:rgb(0 0 0 / 0.4)}.bg-black\/60{background-color:rgb(0 0 0 / 0.6)}.bg-emerald-700{--tw-bg-opacity:1;background-color:rgb(4 120 87 / var(--tw-bg-opacity, 1))}.bg-white\/10{background-color:rgb(255 255 255 / 0.1)}.bg-black\/35{background-color:rgb(0 0 0 / 0.35)}.bg-rose-700{--tw-bg-opacity:1;background-color:rgb(190 18 60 / var(--tw-bg-opacity, 1))}.bg-rose-900\/70{background-color:rgb(136 19 55 / 0.7)}.bg-\[\#EFE2C6\]{--tw-bg-opacity:1;background-color:rgb(239 226 198 / var(--tw-bg-opacity, 1))}.bg-black\/80{background-color:rgb(0 0 0 / 0.8)}.object-cover{object-fit:cover}.p-3{padding:0.75rem}.p-4{padding:1rem}.p-2\.5{padding:0.625rem}.p-5{padding:1.25rem}.px-1\.5{padding-left:0.375rem;padding-right:0.375rem}.px-3{padding-left:0.75rem;padding-right:0.75rem}.px-4{padding-left:1rem;padding-right:1rem}.py-0\.5{padding-top:0.125rem;padding-bottom:0.125rem}.py-1\.5{padding-top:0.375rem;padding-bottom:0.375rem}.py-2{padding-top:0.5rem;padding-bottom:0.5rem}.py-3{padding-top:0.75rem;padding-bottom:0.75rem}.py-5{padding-top:1.25rem;padding-bottom:1.25rem}.px-2{padding-left:0.5rem;padding-right:0.5rem}.px-2\.5{padding-left:0.625rem;padding-right:0.625rem}.py-1{padding-top:0.25rem;padding-bottom:0.25rem}.px-5{padding-left:1.25rem;padding-right:1.25rem}.py-2\.5{padding-top:0.625rem;padding-bottom:0.625rem}.pb-2{padding-bottom:0.5rem}.pb-3{padding-bottom:0.75rem}.pb-4{padding-bottom:1rem}.pt-2{padding-top:0.5rem}.text-left{text-align:left}.text-center{text-align:center}.text-\[10px\]{font-size:10px}.text-\[9px\]{font-size:9px}.text-base{font-size:1rem;line-height:1.5rem}.text-sm{font-size:0.875rem;line-height:1.25rem}.text-xs{font-size:0.75rem;line-height:1rem}.text-2xl{font-size:1.5rem;line-height:2rem}.text-\[11px\]{font-size:11px}.text-lg{font-size:1.125rem;line-height:1.75rem}.text-xl{font-size:1.25rem;line-height:1.75rem}.font-black{font-weight:900}.font-bold{font-weight:700}.font-extrabold{font-weight:800}.uppercase{text-transform:uppercase}.leading-relaxed{line-height:1.625}.tracking-wide{letter-spacing:0.025em}.tracking-wider{letter-spacing:0.05em}.text-\[\#EFE2C6\]{--tw-text-opacity:1;color:rgb(239 226 198 / var(--tw-text-opacity, 1))}.text-\[\#EFE2C6\]\/80{color:rgb(239 226 198 / 0.8)}.text-white{--tw-text-opacity:1;color:rgb(255 255 255 / var(--tw-text-opacity, 1))}.text-\[\#EFE2C6\]\/75{color:rgb(239 226 198 / 0.75)}.text-\[\#EFE2C6\]\/90{color:rgb(239 226 198 / 0.9)}.text-amber-300{--tw-text-opacity:1;color:rgb(252 211 77 / var(--tw-text-opacity, 1))}.text-emerald-300{--tw-text-opacity:1;color:rgb(110 231 183 / var(--tw-text-opacity, 1))}.text-rose-200{--tw-text-opacity:1;color:rgb(254 205 211 / var(--tw-text-opacity, 1))}.text-rose-300{--tw-text-opacity:1;color:rgb(253 164 175 / var(--tw-text-opacity, 1))}.text-sky-300{--tw-text-opacity:1;color:rgb(125 211 252 / var(--tw-text-opacity, 1))}.text-\[\#380b14\]{--tw-text-opacity:1;color:rgb(56 11 20 / var(--tw-text-opacity, 1))}.accent-\[\#EFE2C6\]{accent-color:#EFE2C6}.opacity-0{opacity:0}.shadow{--tw-shadow:0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px -1px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-md{--tw-shadow:0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-xl{--tw-shadow:0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);--tw-shadow-colored:0 20px 25px -5px var(--tw-shadow-color), 0 8px 10px -6px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.shadow-2xl{--tw-shadow:0 25px 50px -12px rgb(0 0 0 / 0.25);--tw-shadow-colored:0 25px 50px -12px var(--tw-shadow-color);box-shadow:var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow)}.transition{transition-property:color, background-color, border-color, fill, stroke, opacity, box-shadow, transform, filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter;transition-property:color, background-color, border-color, text-decoration-color, fill, stroke, opacity, box-shadow, transform, filter, backdrop-filter, -webkit-text-decoration-color, -webkit-backdrop-filter;transition-timing-function:cubic-bezier(0.4, 0, 0.2, 1);transition-duration:150ms}.hover\:bg-amber-500:hover{--tw-bg-opacity:1;background-color:rgb(245 158 11 / var(--tw-bg-opacity, 1))}.hover\:bg-emerald-600:hover{--tw-bg-opacity:1;background-color:rgb(5 150 105 / var(--tw-bg-opacity, 1))}.hover\:bg-white\/20:hover{background-color:rgb(255 255 255 / 0.2)}.hover\:bg-rose-600:hover{--tw-bg-opacity:1;background-color:rgb(225 29 72 / var(--tw-bg-opacity, 1))}.hover\:bg-rose-800:hover{--tw-bg-opacity:1;background-color:rgb(159 18 57 / var(--tw-bg-opacity, 1))}.hover\:opacity-90:hover{opacity:0.9}.group:hover .group-hover\:opacity-100{opacity:1}@media (min-width: 640px){.sm\:h-14{height:3.5rem}.sm\:h-\[500px\]{height:500px}.sm\:w-14{width:3.5rem}.sm\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}.sm\:grid-cols-3{grid-template-columns:repeat(3, minmax(0, 1fr))}.sm\:gap-2{gap:0.5rem}.sm\:p-5{padding:1.25rem}.sm\:p-8{padding:2rem}.sm\:px-6{padding-left:1.5rem;padding-right:1.5rem}.sm\:text-lg{font-size:1.125rem;line-height:1.75rem}.sm\:text-sm{font-size:0.875rem;line-height:1.25rem}.sm\:text-xl{font-size:1.25rem;line-height:1.75rem}.sm\:text-2xl{font-size:1.5rem;line-height:2rem}.sm\:text-base{font-size:1rem;line-height:1.5rem}}@media (min-width: 768px){.md\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}}@media (min-width: 1024px){.lg\:grid-cols-4{grid-template-columns:repeat(4, minmax(0, 1fr))}.lg\:grid-cols-2{grid-template-columns:repeat(2, minmax(0, 1fr))}}</style></head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- الشريط العلوي -->
+  <header class="club-gradient border-b cream-border sticky top-0 z-40 shadow-xl">
+    <div class="max-w-7xl mx-auto px-3 sm:px-6 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-3">
+        <!-- شعار النادي القابل للتغيير -->
+        <label for="crest-upload" class="cursor-pointer group relative w-12 h-12 sm:w-14 sm:h-14 rounded-full overflow-hidden border-2 border-[#EFE2C6] bg-[#380b14] flex items-center justify-center shadow-md" title="اضغط لرفع شعار النادي">
+          <img id="custom-crest-img" src="" alt="شعار النادي" class="hidden w-full h-full object-cover">
+          <svg id="default-crest-svg" class="w-8 h-8 text-[#EFE2C6]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M12 2L4 5v6.09c0 5.05 3.41 9.76 8 10.91 4.59-1.15 8-5.86 8-10.91V5l-8-3z"></path>
+            <circle cx="12" cy="11" r="3"></circle>
+          </svg>
+          <span class="absolute inset-0 bg-black/60 text-[9px] text-white opacity-0 group-hover:opacity-100 flex items-center justify-center transition">تغيير</span>
+        </label>
+        <input type="file" id="crest-upload" accept="image/*" class="hidden" onchange="handleCrestUpload(event)">
+
+        <div>
+          <h1 id="header-club-name" class="text-base sm:text-xl font-black cream-text tracking-wide">الاتحاد الرياضي الأزموري</h1>
+          <p class="text-xs text-[#EFE2C6]/80">منصة التحليل التكتيكي والأداء الفني • كرة القدم النسوية</p>
+        </div>
+      </div>
+
+      <!-- أزرار التحكم السريعة -->
+      <div class="flex flex-wrap items-center gap-2">
+        <button onclick="downloadStandaloneApp()" class="px-3 py-2 rounded-xl bg-emerald-700 hover:bg-emerald-600 text-white text-xs sm:text-sm font-bold flex items-center gap-1.5 shadow transition">
+          <span>💾</span>
+          <span>حفظ البرنامج بجهازك</span>
+        </button>
+        <button onclick="openThemeModal()" class="px-3 py-2 rounded-xl bg-white/10 hover:bg-white/20 cream-text text-xs sm:text-sm font-bold border cream-border transition" title="تعديل الألوان والاسم">
+          🎨 الهوية
+        </button>
+        <button onclick="saveCurrentMatch()" class="px-3 py-2 rounded-xl cream-bg hover:opacity-90 text-xs sm:text-sm font-extrabold shadow transition">
+          ✅ حفظ المباراة
+        </button>
+      </div>
+    </div>
+
+    <!-- شريط التبويبات -->
+    <nav class="max-w-7xl mx-auto px-3 sm:px-6 flex gap-1 sm:gap-2 overflow-x-auto pb-2">
+      <button id="tab-btn-analysis" onclick="switchTab('analysis')" class="tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition whitespace-nowrap bg-white/10 cream-text">
+        📊 التحليل التكتيكي
+      </button>
+      <button id="tab-btn-board" onclick="switchTab('board')" class="tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold hover:bg-white/20 transition whitespace-nowrap cream-bg">
+        🏟️ السبورة التكتيكية
+      </button>
+      <button id="tab-btn-poster" onclick="switchTab('poster')" class="tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold hover:bg-white/20 transition whitespace-nowrap bg-white/10 cream-text">
+        🖼️ بطاقة التقرير والتصدير
+      </button>
+      <button id="tab-btn-archive" onclick="switchTab('archive')" class="tab-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white/10 cream-text hover:bg-white/20 transition whitespace-nowrap flex items-center gap-1.5">
+        <span>📁 الأرشيف</span>
+        <span id="archive-count" class="px-1.5 py-0.5 text-[10px] rounded-full bg-black/40">0</span>
+      </button>
+    </nav>
+  </header>
+
+  <!-- المحتوى الرئيسي -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-3 sm:px-6 py-5">
+
+    <!-- 1. قسم التحليل التكتيكي -->
+    <section id="section-analysis" class="space-y-5 hidden">
+      <!-- بطاقة بيانات المباراة -->
+      <div class="glass-card rounded-2xl p-4 sm:p-5">
+        <div class="flex flex-wrap items-center justify-between gap-2 mb-4 border-b cream-border pb-3">
+          <h2 class="text-base sm:text-lg font-extrabold cream-text">📋 بطاقة المباراة والمعطيات الأساسية</h2>
+          <div class="flex gap-2">
+            <button onclick="copyAIPrompt()" class="px-3 py-1.5 rounded-xl bg-amber-600/90 hover:bg-amber-500 text-white text-xs font-bold transition">
+              🤖 نسخ نص التحليل للذكاء الاصطناعي
+            </button>
+            <button onclick="resetForm()" class="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold cream-text transition">
+              🔄 مباراة جديدة
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+          <div>
+            <label class="block text-xs cream-text/80 mb-1">الفئة</label>
+            <select id="match-category" onchange="updateLivePreview()" class="w-full rounded-xl bg-black/40 border cream-border px-3 py-2 text-sm text-white">
+              <option value="الفريق الأول - سيدات">الفريق الأول - سيدات</option>
+              <option value="فئة أقل من 17 سنة (U17)">فئة أقل من 17 سنة (U17)</option>
+              <option value="فئة أقل من 15 سنة (U15)">فئة أقل من 15 سنة (U15)</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs cream-text/80 mb-1">الفريق الخصم</label>
+            <input type="text" id="opponent-name" oninput="updateLivePreview()" placeholder="مثال: الدفاع الحسني الجديدي النسوي" class="w-full rounded-xl bg-black/40 border cream-border px-3 py-2 text-sm text-white">
+          </div>
+          <div>
+            <label class="block text-xs cream-text/80 mb-1">التاريخ</label>
+            <input type="date" id="match-date" onchange="updateLivePreview()" class="w-full rounded-xl bg-black/40 border cream-border px-3 py-2 text-sm text-white">
+          </div>
+          <div class="grid grid-cols-2 gap-2">
+            <div>
+              <label class="block text-xs cream-text/80 mb-1">أزمور (أهداف)</label>
+              <input type="number" id="score-home" value="2" min="0" oninput="updateLivePreview()" class="w-full rounded-xl bg-black/40 border cream-border px-3 py-2 text-sm text-center font-bold text-white">
+            </div>
+            <div>
+              <label class="block text-xs cream-text/80 mb-1">الخصم (أهداف)</label>
+              <input type="number" id="score-away" value="1" min="0" oninput="updateLivePreview()" class="w-full rounded-xl bg-black/40 border cream-border px-3 py-2 text-sm text-center font-bold text-white">
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 mt-3">
+          <div>
+            <label class="block text-xs cream-text/80 mb-1">تشكيل اتحاد أزمور</label>
+            <select id="formation-home" onchange="applyPresetFormation(this.value); updateLivePreview()" class="w-full rounded-xl bg-black/40 border cream-border px-3 py-2 text-sm text-white">
+              <option value="4-3-3">4-3-3</option>
+              <option value="4-2-3-1">4-2-3-1</option>
+              <option value="4-4-2">4-4-2</option>
+              <option value="3-5-2">3-5-2</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs cream-text/80 mb-1">تشكيل الخصم</label>
+            <input type="text" id="formation-away" value="4-4-2" oninput="updateLivePreview()" class="w-full rounded-xl bg-black/40 border cream-border px-3 py-2 text-sm text-white">
+          </div>
+          <div>
+            <label class="block text-xs cream-text/80 mb-1">الاستحواذ (%)</label>
+            <input type="number" id="stat-possession" value="58" min="0" max="100" oninput="updateLivePreview()" class="w-full rounded-xl bg-black/40 border cream-border px-3 py-2 text-sm text-white">
+          </div>
+        </div>
+      </div>
+
+      <!-- مؤشرات الأداء -->
+      <div class="glass-card rounded-2xl p-4 sm:p-5">
+        <h3 class="text-base font-extrabold cream-text mb-3">📈 مؤشرات الأداء الفني (تقييم من 10)</h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div class="bg-black/30 p-3 rounded-xl border cream-border">
+            <div class="flex justify-between text-xs mb-1">
+              <span>البناء الهجومي</span>
+              <span id="val-attack" class="font-bold cream-text">8/10</span>
+            </div>
+            <input type="range" id="rate-attack" min="1" max="10" value="8" oninput="updateSliders()" class="w-full accent-[#EFE2C6]">
+          </div>
+          <div class="bg-black/30 p-3 rounded-xl border cream-border">
+            <div class="flex justify-between text-xs mb-1">
+              <span>التنظيم الدفاعي</span>
+              <span id="val-defense" class="font-bold cream-text">7/10</span>
+            </div>
+            <input type="range" id="rate-defense" min="1" max="10" value="7" oninput="updateSliders()" class="w-full accent-[#EFE2C6]">
+          </div>
+          <div class="bg-black/30 p-3 rounded-xl border cream-border">
+            <div class="flex justify-between text-xs mb-1">
+              <span>الضغط والتحولات</span>
+              <span id="val-pressing" class="font-bold cream-text">8/10</span>
+            </div>
+            <input type="range" id="rate-pressing" min="1" max="10" value="8" oninput="updateSliders()" class="w-full accent-[#EFE2C6]">
+          </div>
+          <div class="bg-black/30 p-3 rounded-xl border cream-border">
+            <div class="flex justify-between text-xs mb-1">
+              <span>اللياقة والانضباط</span>
+              <span id="val-fitness" class="font-bold cream-text">9/10</span>
+            </div>
+            <input type="range" id="rate-fitness" min="1" max="10" value="9" oninput="updateSliders()" class="w-full accent-[#EFE2C6]">
+          </div>
+        </div>
+      </div>
+
+      <!-- تحليل الفريق والخصم -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-4">
+        <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-3">
+          <h3 class="text-base font-extrabold cream-text">🦁 تحليل أداء اتحاد أزمور</h3>
+          <div>
+            <label class="block text-xs text-emerald-300 font-bold mb-1">نقاط القوة والإيجابيات</label>
+            <textarea id="team-strengths" rows="3" oninput="updateLivePreview()" placeholder="• خروج سلس بالكرة عبر الرواق الأيمن..." class="w-full rounded-xl bg-black/40 border cream-border p-3 text-sm text-white"></textarea>
+          </div>
+          <div>
+            <label class="block text-xs text-amber-300 font-bold mb-1">الثغرات ونقاط التحسين</label>
+            <textarea id="team-weaknesses" rows="3" oninput="updateLivePreview()" placeholder="• ترك مساحات خلف الأظهرة عند التقدم..." class="w-full rounded-xl bg-black/40 border cream-border p-3 text-sm text-white"></textarea>
+          </div>
+        </div>
+
+        <div class="glass-card rounded-2xl p-4 sm:p-5 space-y-3">
+          <h3 class="text-base font-extrabold cream-text">🔍 تحليل الخصم والتوصيات الفنية</h3>
+          <div>
+            <label class="block text-xs text-rose-300 font-bold mb-1">نقاط ضعف الخصم ومفاتيح لعبه</label>
+            <textarea id="opp-weaknesses" rows="3" oninput="updateLivePreview()" placeholder="• بطء في ارتداد قلبي الدفاع..." class="w-full rounded-xl bg-black/40 border cream-border p-3 text-sm text-white"></textarea>
+          </div>
+          <div>
+            <label class="block text-xs text-sky-300 font-bold mb-1">توصيات الطاقم الفني للمباراة</label>
+            <textarea id="opp-recommendations" rows="3" oninput="updateLivePreview()" placeholder="1. تطبيق ضغط عالٍ موجه..." class="w-full rounded-xl bg-black/40 border cream-border p-3 text-sm text-white"></textarea>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. قسم السبورة التكتيكية -->
+    <section id="section-board" class="space-y-4">
+      <div id="board-wrapper" class="glass-card rounded-2xl p-3 sm:p-5 space-y-3">
+        <!-- شريط أدوات السبورة -->
+        <div class="flex flex-wrap items-center justify-between gap-2 border-b cream-border pb-3">
+          <div>
+            <h2 class="text-sm sm:text-base font-extrabold cream-text">🏟️ السبورة التكتيكية التفاعلية</h2>
+            <p class="text-[11px] text-[#EFE2C6]/75">انقر مرتين على أي لاعبة لإضافة صورتها واسمها • اسحب للتحريك أو اختر أداة الأسهم</p>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-1.5">
+            <button id="tool-move" onclick="setBoardTool('move')" class="px-3 py-1.5 rounded-xl text-xs font-bold transition cream-bg">
+              ✋ تحريك اللاعبات
+            </button>
+            <button id="tool-arrow-solid" onclick="setBoardTool('solid')" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-white/10 cream-text hover:bg-white/20 transition">
+              ↗️ سهم تمرير
+            </button>
+            <button id="tool-arrow-dashed" onclick="setBoardTool('dashed')" class="px-3 py-1.5 rounded-xl text-xs font-bold hover:bg-white/20 transition bg-white/10 cream-text">
+              ⇢ تحرك بدون كرة
+            </button>
+            <button onclick="undoLastArrow()" class="px-2.5 py-1.5 rounded-xl text-xs font-bold bg-white/10 cream-text hover:bg-white/20" title="تراجع عن آخر سهم">
+              ↩️
+            </button>
+            <button onclick="clearAllArrows()" class="px-2.5 py-1.5 rounded-xl text-xs font-bold bg-rose-900/70 text-rose-200 hover:bg-rose-800" title="مسح جميع الأسهم">
+              🗑️ مسح الأسهم
+            </button>
+            <button onclick="toggleAwayTeam()" class="px-2.5 py-1.5 rounded-xl text-xs font-bold bg-white/10 cream-text hover:bg-white/20">
+              👥 الخصم
+            </button>
+            <button id="btn-standalone-board" onclick="toggleStandaloneBoard()" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-emerald-700 hover:bg-emerald-600 text-white shadow">⛶ ملء الشاشة</button>
+          </div>
+        </div>
+
+        <!-- الملعب -->
+        <div id="tactical-pitch" class="pitch-container w-full max-w-[1050px] h-[380px] sm:h-[500px] mx-auto rounded-2xl">
+          <!-- خطوط الملعب SVG -->
+          <svg class="w-full h-full pointer-events-none" viewBox="0 0 1000 620" preserveAspectRatio="none">
+            <rect x="20" y="20" width="960" height="580" fill="none" stroke="rgba(239,226,198,0.75)" stroke-width="3"></rect>
+            <line x1="500" y1="20" x2="500" y2="600" stroke="rgba(239,226,198,0.75)" stroke-width="3"></line>
+            <circle cx="500" cy="310" r="75" fill="none" stroke="rgba(239,226,198,0.75)" stroke-width="3"></circle>
+            <circle cx="500" cy="310" r="5" fill="rgba(239,226,198,0.9)"></circle>
+            <!-- منطقة الجزاء اليمنى -->
+            <rect x="835" y="135" width="145" height="350" fill="none" stroke="rgba(239,226,198,0.75)" stroke-width="3"></rect>
+            <rect x="925" y="220" width="55" height="180" fill="none" stroke="rgba(239,226,198,0.75)" stroke-width="3"></rect>
+            <!-- منطقة الجزاء اليسرى -->
+            <rect x="20" y="135" width="145" height="350" fill="none" stroke="rgba(239,226,198,0.75)" stroke-width="3"></rect>
+            <rect x="20" y="220" width="55" height="180" fill="none" stroke="rgba(239,226,198,0.75)" stroke-width="3"></rect>
+          </svg>
+
+          <!-- طبقة رسم الأسهم التكتيكية -->
+          <svg id="arrows-svg" class="absolute inset-0 w-full h-full pointer-events-none z-10" viewBox="0 0 1000 620" preserveAspectRatio="none">
+            <defs>
+              <marker id="arrowhead-solid" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+                <polygon points="0 0, 8 3, 0 6" fill="#EFE2C6"></polygon>
+              </marker>
+              <marker id="arrowhead-dashed" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+                <polygon points="0 0, 8 3, 0 6" fill="#FACC15"></polygon>
+              </marker>
+            </defs>
+            <g id="arrows-layer"></g>
+            <line id="temp-arrow" x1="401.9039786674641" y1="465.0954002708136" x2="429.0182298481054" y2="520.4529974149604" stroke="#FACC15" stroke-width="4" marker-end="url(#arrowhead-dashed)" class="hidden" stroke-dasharray="12,8"></line>
+          </svg>
+
+          <!-- حاوية اللاعبات والكرة -->
+          <div id="tokens-layer" class="absolute inset-0"><div class="player-token player-home" style="left: 93.0952%; top: 49.5%;">1<span class="player-label-tag">حارسة</span></div><div class="player-token player-home" style="left: 75%; top: 82%;">2<span class="player-label-tag">ظهيرة يمنى</span></div><div class="player-token player-home" style="left: 78%; top: 60%;">4<span class="player-label-tag">مدافعة</span></div><div class="player-token player-home" style="left: 78%; top: 40%;">5<span class="player-label-tag">مدافعة</span></div><div class="player-token player-home" style="left: 75%; top: 18%;">3<span class="player-label-tag">ظهيرة يسرى</span></div><div class="player-token player-home" style="left: 60%; top: 50%;">6<span class="player-label-tag">ارتكاز</span></div><div class="player-token player-home" style="left: 52%; top: 68%;">8<span class="player-label-tag">وسط</span></div><div class="player-token player-home" style="left: 52%; top: 32%;">10<span class="player-label-tag">صانعة لعب</span></div><div class="player-token player-home" style="left: 32%; top: 80%;">7<span class="player-label-tag">جناح أيمن</span></div><div class="player-token player-home" style="left: 26%; top: 50%;">9<span class="player-label-tag">مهاجمة</span></div><div class="player-token player-home" style="left: 32%; top: 20%;">11<span class="player-label-tag">جناح أيسر</span></div><div class="ball-token" style="left: 50%; top: 50%;">⚽</div></div>
+        </div>
+
+        <!-- شريط اختيار اللاعبات لتعديل الصورة والاسم -->
+        <div class="bg-black/30 rounded-xl p-2.5 border cream-border flex flex-wrap items-center justify-between gap-2">
+          <div id="player-roster-bar" class="flex flex-wrap gap-1.5"><button class="px-2 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-[11px] cream-text font-bold">#1 حارسة</button><button class="px-2 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-[11px] cream-text font-bold">#2 ظهيرة يمنى</button><button class="px-2 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-[11px] cream-text font-bold">#4 مدافعة</button><button class="px-2 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-[11px] cream-text font-bold">#5 مدافعة</button><button class="px-2 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-[11px] cream-text font-bold">#3 ظهيرة يسرى</button><button class="px-2 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-[11px] cream-text font-bold">#6 ارتكاز</button><button class="px-2 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-[11px] cream-text font-bold">#8 وسط</button><button class="px-2 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-[11px] cream-text font-bold">#10 صانعة لعب</button><button class="px-2 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-[11px] cream-text font-bold">#7 جناح أيمن</button><button class="px-2 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-[11px] cream-text font-bold">#9 مهاجمة</button><button class="px-2 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-[11px] cream-text font-bold">#11 جناح أيسر</button></div>
+          <button onclick="applyPresetFormation(document.getElementById('formation-home').value)" class="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold cream-text">
+            📍 إعادة ضبط التمركز
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. قسم بطاقة التقرير والتصدير -->
+    <section id="section-poster" class="space-y-4 hidden">
+      <div class="flex flex-wrap items-center justify-between gap-3 glass-card p-4 rounded-2xl">
+        <div>
+          <h2 class="text-base font-extrabold cream-text">🖼️ معاينة بطاقة التحليل الجاهزة للنشر والطباعة</h2>
+          <p class="text-xs text-[#EFE2C6]/75">تتحدث البطاقة تلقائياً حسب معطيات المباراة والسبورة التكتيكية</p>
+        </div>
+        <div class="flex flex-wrap gap-2">
+          <button onclick="exportPosterAsPNG()" class="px-4 py-2 rounded-xl cream-bg font-extrabold text-xs sm:text-sm shadow hover:opacity-90">
+            📸 تحميل صورة PNG
+          </button>
+          <button onclick="exportPosterAsPDF()" class="px-4 py-2 rounded-xl bg-rose-700 hover:bg-rose-600 text-white font-extrabold text-xs sm:text-sm shadow">
+            📄 تحميل ملف PDF
+          </button>
+          <button onclick="window.print()" class="px-4 py-2 rounded-xl bg-white/10 hover:bg-white/20 cream-text font-bold text-xs sm:text-sm border cream-border">
+            🖨️ طباعة
+          </button>
+        </div>
+      </div>
+
+      <!-- منطقة التصميم للتصدير -->
+      <div id="poster-export-area" class="club-gradient rounded-3xl p-5 sm:p-8 border-2 border-[#EFE2C6] max-w-4xl mx-auto shadow-2xl space-y-6">
+        <div class="flex items-center justify-between border-b border-[#EFE2C6]/30 pb-4">
+          <div class="flex items-center gap-3">
+            <img id="poster-crest" src="" class="hidden w-14 h-14 rounded-full border-2 border-[#EFE2C6] object-cover">
+            <div>
+              <span class="text-xs uppercase tracking-wider text-[#EFE2C6]/80 block">تقرير التحليل التكتيكي</span>
+              <h2 id="poster-club-title" class="text-xl sm:text-2xl font-black cream-text">الاتحاد الرياضي الأزموري</h2>
+              <span id="poster-category" class="text-xs cream-bg px-2.5 py-0.5 rounded-full font-bold inline-block mt-1">الفريق الأول - سيدات</span>
+            </div>
+          </div>
+          <div class="text-left">
+            <div id="poster-date" class="text-xs cream-text/80 mb-1">2026-12-05</div>
+            <div class="bg-black/40 px-4 py-2 rounded-2xl border border-[#EFE2C6]/40 text-center">
+              <div class="text-xs cream-text/80" id="poster-opponent">ضد الخصم</div>
+              <div class="text-2xl font-black cream-text" id="poster-score">2 - 1</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-3 gap-3 text-center">
+          <div class="bg-black/30 rounded-2xl p-3 border border-[#EFE2C6]/20">
+            <div class="text-xs cream-text/75">التشكيل</div>
+            <div id="poster-formation" class="text-lg font-black cream-text">4-3-3</div>
+          </div>
+          <div class="bg-black/30 rounded-2xl p-3 border border-[#EFE2C6]/20">
+            <div class="text-xs cream-text/75">الاستحواذ</div>
+            <div id="poster-possession" class="text-lg font-black cream-text">58%</div>
+          </div>
+          <div class="bg-black/30 rounded-2xl p-3 border border-[#EFE2C6]/20">
+            <div class="text-xs cream-text/75">معدل الأداء</div>
+            <div id="poster-avg-rating" class="text-lg font-black cream-text">8.0 / 10</div>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-sm">
+          <div class="bg-black/35 rounded-2xl p-4 border border-[#EFE2C6]/25">
+            <h4 class="font-extrabold text-emerald-300 mb-2">✅ نقاط القوة</h4>
+            <p id="poster-strengths" class="whitespace-pre-line text-xs leading-relaxed text-[#EFE2C6]/90">لم تُدخل ملاحظات بعد.</p>
+          </div>
+          <div class="bg-black/35 rounded-2xl p-4 border border-[#EFE2C6]/25">
+            <h4 class="font-extrabold text-amber-300 mb-2">⚠️ نقاط التحسين</h4>
+            <p id="poster-weaknesses" class="whitespace-pre-line text-xs leading-relaxed text-[#EFE2C6]/90">لم تُدخل ملاحظات بعد.</p>
+          </div>
+          <div class="bg-black/35 rounded-2xl p-4 border border-[#EFE2C6]/25">
+            <h4 class="font-extrabold text-rose-300 mb-2">🔍 تحليل الخصم</h4>
+            <p id="poster-opp" class="whitespace-pre-line text-xs leading-relaxed text-[#EFE2C6]/90">لم تُدخل ملاحظات بعد.</p>
+          </div>
+          <div class="bg-black/35 rounded-2xl p-4 border border-[#EFE2C6]/25">
+            <h4 class="font-extrabold text-sky-300 mb-2">🎯 توصيات الطاقم</h4>
+            <p id="poster-recs" class="whitespace-pre-line text-xs leading-relaxed text-[#EFE2C6]/90">لم تُدخل ملاحظات بعد.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. قسم الأرشيف -->
+    <section id="section-archive" class="hidden space-y-4">
+      <div class="glass-card rounded-2xl p-4 sm:p-5">
+        <div class="flex items-center justify-between mb-4">
+          <h2 class="text-base sm:text-lg font-extrabold cream-text">📁 سجل المباريات المحفوظة</h2>
+        </div>
+        <div id="archive-list" class="grid grid-cols-1 md:grid-cols-2 gap-3"></div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- نافذة تعديل صورة واسم اللاعبة -->
+  <div id="player-edit-modal" class="fixed inset-0 bg-black/80 hidden items-center justify-center z-50 p-4">
+    <div class="club-gradient border-2 border-[#EFE2C6] rounded-2xl p-5 max-w-sm w-full space-y-4">
+      <h3 class="text-base font-extrabold cream-text">تعديل بيانات اللاعبة #<span id="edit-player-num">1</span></h3>
+      <div>
+        <label class="block text-xs cream-text/80 mb-1">اسم اللاعبة</label>
+        <input type="text" id="edit-player-name" placeholder="اكتب اسم اللاعبة..." class="w-full rounded-xl bg-black/40 border cream-border px-3 py-2 text-sm text-white">
+      </div>
+      <div>
+        <label class="block text-xs cream-text/80 mb-1">صورة اللاعبة (اختياري)</label>
+        <input type="file" id="edit-player-photo" accept="image/*" class="w-full text-xs text-[#EFE2C6]">
+      </div>
+      <div class="flex justify-end gap-2 pt-2">
+        <button onclick="closePlayerModal()" class="px-4 py-2 rounded-xl bg-white/10 text-xs font-bold cream-text">إلغاء</button>
+        <button onclick="savePlayerModal()" class="px-4 py-2 rounded-xl cream-bg text-xs font-extrabold">حفظ</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- نافذة تعديل الهوية البصرية -->
+  <div id="theme-modal" class="fixed inset-0 bg-black/80 items-center justify-center z-50 p-4 hidden">
+    <div class="club-gradient border-2 border-[#EFE2C6] rounded-2xl p-5 max-w-sm w-full space-y-4">
+      <h3 class="text-base font-extrabold cream-text">🎨 تخصيص الهوية البصرية للنادي</h3>
+      <div>
+        <label class="block text-xs cream-text/80 mb-1">اسم النادي</label>
+        <input type="text" id="setting-club-name" value="الاتحاد الرياضي الأزموري" oninput="applyCustomTheme()" class="w-full rounded-xl bg-black/40 border cream-border px-3 py-2 text-sm text-white">
+      </div>
+      <div class="grid grid-cols-2 gap-3">
+        <div>
+          <label class="block text-xs cream-text/80 mb-1">اللون الأساسي (العنابي)</label>
+          <input type="color" id="setting-primary-color" value="#531320" onchange="applyCustomTheme()" class="w-full h-10 rounded-xl cursor-pointer">
+        </div>
+        <div>
+          <label class="block text-xs cream-text/80 mb-1">اللون الثانوي (الكريمي)</label>
+          <input type="color" id="setting-cream-color" value="#EFE2C6" onchange="applyCustomTheme()" class="w-full h-10 rounded-xl cursor-pointer">
+        </div>
+      </div>
+      <div class="flex justify-between pt-2">
+        <button onclick="resetDefaultTheme()" class="px-3 py-2 rounded-xl bg-white/10 text-xs font-bold cream-text">استعادة الافتراضي</button>
+        <button onclick="closeThemeModal()" class="px-4 py-2 rounded-xl cream-bg text-xs font-extrabold">إغلاق</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- إشعار منبثق -->
+  <div id="toast-box" class="fixed bottom-5 left-1/2 -translate-x-1/2 bg-[#EFE2C6] text-[#380b14] px-5 py-2.5 rounded-full font-extrabold text-xs sm:text-sm shadow-2xl hidden z-50"></div>
+
+  <script>
+    const STORAGE_KEY = 'us_azemmour_matches_v1';
+    const THEME_KEY = 'us_azemmour_theme_v1';
+    const PLAYERS_KEY = 'us_azemmour_players_v1';
+
+    let currentBoardTool = 'move';
+    let showAwayTeam = true;
+    let arrowsList = [];
+    let editingPlayerIndex = null;
+
+    // بيانات اللاعبات الافتراضية (تشكيل 4-3-3)
+    let homePlayers = [
+      { num: 1, name: 'حارسة', x: 92, y: 50, photo: '' },
+      { num: 2, name: 'ظهيرة يمنى', x: 75, y: 82, photo: '' },
+      { num: 4, name: 'مدافعة', x: 78, y: 60, photo: '' },
+      { num: 5, name: 'مدافعة', x: 78, y: 40, photo: '' },
+      { num: 3, name: 'ظهيرة يسرى', x: 75, y: 18, photo: '' },
+      { num: 6, name: 'ارتكاز', x: 60, y: 50, photo: '' },
+      { num: 8, name: 'وسط', x: 52, y: 68, photo: '' },
+      { num: 10, name: 'صانعة لعب', x: 52, y: 32, photo: '' },
+      { num: 7, name: 'جناح أيمن', x: 32, y: 80, photo: '' },
+      { num: 9, name: 'مهاجمة', x: 26, y: 50, photo: '' },
+      { num: 11, name: 'جناح أيسر', x: 32, y: 20, photo: '' }
+    ];
+
+    let awayPlayers = [
+      { num: 1, x: 8, y: 50 },
+      { num: 2, x: 24, y: 18 },
+      { num: 4, x: 22, y: 40 },
+      { num: 5, x: 22, y: 60 },
+      { num: 3, x: 24, y: 82 },
+      { num: 6, x: 40, y: 38 },
+      { num: 8, x: 40, y: 62 },
+      { num: 7, x: 44, y: 15 },
+      { num: 11, x: 44, y: 85 },
+      { num: 9, x: 62, y: 42 },
+      { num: 10, x: 62, y: 58 }
+    ];
+
+    let ballPos = { x: 50, y: 50 };
+
+    function showToast(msg) {
+      const box = document.getElementById('toast-box');
+      box.textContent = msg;
+      box.classList.remove('hidden');
+      setTimeout(() => box.classList.add('hidden'), 2800);
+    }
+
+    function switchTab(tabName) {
+      ['analysis', 'board', 'poster', 'archive'].forEach(t => {
+        document.getElementById('section-' + t).classList.add('hidden');
+        const btn = document.getElementById('tab-btn-' + t);
+        btn.classList.remove('cream-bg');
+        btn.classList.add('bg-white/10', 'cream-text');
+      });
+      document.getElementById('section-' + tabName).classList.remove('hidden');
+      const activeBtn = document.getElementById('tab-btn-' + tabName);
+      activeBtn.classList.remove('bg-white/10', 'cream-text');
+      activeBtn.classList.add('cream-bg');
+
+      if (tabName === 'poster') updateLivePreview();
+      if (tabName === 'archive') renderArchive();
+    }
+
+    function updateSliders() {
+      ['attack', 'defense', 'pressing', 'fitness'].forEach(key => {
+        const val = document.getElementById('rate-' + key).value;
+        document.getElementById('val-' + key).textContent = val + '/10';
+      });
+      updateLivePreview();
+    }
+
+    function updateLivePreview() {
+      const opp = document.getElementById('opponent-name').value || 'الخصم';
+      const cat = document.getElementById('match-category').value;
+      const date = document.getElementById('match-date').value;
+      const sh = document.getElementById('score-home').value;
+      const sa = document.getElementById('score-away').value;
+      const formH = document.getElementById('formation-home').value;
+      const poss = document.getElementById('stat-possession').value;
+
+      document.getElementById('poster-club-title').textContent = document.getElementById('header-club-name').textContent;
+      document.getElementById('poster-category').textContent = cat;
+      document.getElementById('poster-date').textContent = date;
+      document.getElementById('poster-opponent').textContent = 'ضد ' + opp;
+      document.getElementById('poster-score').textContent = `${sh} - ${sa}`;
+      document.getElementById('poster-formation').textContent = formH;
+      document.getElementById('poster-possession').textContent = poss + '%';
+
+      const avg = (
+        Number(document.getElementById('rate-attack').value) +
+        Number(document.getElementById('rate-defense').value) +
+        Number(document.getElementById('rate-pressing').value) +
+        Number(document.getElementById('rate-fitness').value)
+      ) / 4;
+      document.getElementById('poster-avg-rating').textContent = avg.toFixed(1) + ' / 10';
+
+      document.getElementById('poster-strengths').textContent = document.getElementById('team-strengths').value || 'لم تُدخل ملاحظات بعد.';
+      document.getElementById('poster-weaknesses').textContent = document.getElementById('team-weaknesses').value || 'لم تُدخل ملاحظات بعد.';
+      document.getElementById('poster-opp').textContent = document.getElementById('opp-weaknesses').value || 'لم تُدخل ملاحظات بعد.';
+      document.getElementById('poster-recs').textContent = document.getElementById('opp-recommendations').value || 'لم تُدخل ملاحظات بعد.';
+    }
+
+    // السبورة التكتيكية: إنشاء اللاعبات والكرة
+    function initPitchTokens() {
+      const layer = document.getElementById('tokens-layer');
+      const rosterBar = document.getElementById('player-roster-bar');
+      layer.innerHTML = '';
+      rosterBar.innerHTML = '';
+
+      // لاعبات اتحاد أزمور
+      homePlayers.forEach((p, idx) => {
+        const el = document.createElement('div');
+        el.className = 'player-token player-home';
+        el.style.left = p.x + '%';
+        el.style.top = p.y + '%';
+
+        if (p.photo) {
+          el.innerHTML = `<img src="${p.photo}" class="w-full h-full object-cover rounded-full" /><span class="absolute -top-1 -right-1 bg-[#EFE2C6] text-[#380b14] text-[9px] w-4 h-4 rounded-full flex items-center justify-center font-black">${p.num}</span>`;
+        } else {
+          el.textContent = p.num;
+        }
+
+        if (p.name) {
+          const tag = document.createElement('span');
+          tag.className = 'player-label-tag';
+          tag.textContent = p.name;
+          el.appendChild(tag);
+        }
+
+        el.addEventListener('dblclick', () => openPlayerModal(idx));
+        makeDraggable(el, (nx, ny) => {
+          homePlayers[idx].x = nx;
+          homePlayers[idx].y = ny;
+        });
+        layer.appendChild(el);
+
+        // زر في شريط اللاعبات السفلي
+        const btn = document.createElement('button');
+        btn.className = 'px-2 py-1 rounded-lg bg-white/10 hover:bg-white/20 text-[11px] cream-text font-bold';
+        btn.textContent = `#${p.num} ${p.name || ''}`;
+        btn.onclick = () => openPlayerModal(idx);
+        rosterBar.appendChild(btn);
+      });
+
+      // لاعبات الخصم
+      if (showAwayTeam) {
+        awayPlayers.forEach((p, idx) => {
+          const el = document.createElement('div');
+          el.className = 'player-token player-away';
+          el.style.left = p.x + '%';
+          el.style.top = p.y + '%';
+          el.textContent = p.num;
+          makeDraggable(el, (nx, ny) => {
+            awayPlayers[idx].x = nx;
+            awayPlayers[idx].y = ny;
+          });
+          layer.appendChild(el);
+        });
+      }
+
+      // الكرة
+      const ball = document.createElement('div');
+      ball.className = 'ball-token';
+      ball.style.left = ballPos.x + '%';
+      ball.style.top = ballPos.y + '%';
+      ball.textContent = '⚽';
+      makeDraggable(ball, (nx, ny) => {
+        ballPos.x = nx;
+        ballPos.y = ny;
+      });
+      layer.appendChild(ball);
+    }
+
+    function makeDraggable(el, onMoveCallback) {
+      const pitch = document.getElementById('tactical-pitch');
+      let dragging = false;
+
+      const startDrag = (e) => {
+        if (currentBoardTool !== 'move') return;
+        e.stopPropagation();
+        dragging = true;
+      };
+
+      const onDrag = (e) => {
+        if (!dragging) return;
+        const rect = pitch.getBoundingClientRect();
+        const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+        let x = ((clientX - rect.left) / rect.width) * 100;
+        let y = ((clientY - rect.top) / rect.height) * 100;
+        x = Math.max(2, Math.min(98, x));
+        y = Math.max(3, Math.min(97, y));
+        el.style.left = x + '%';
+        el.style.top = y + '%';
+        onMoveCallback(x, y);
+      };
+
+      const endDrag = () => { dragging = false; };
+
+      el.addEventListener('mousedown', startDrag);
+      el.addEventListener('touchstart', startDrag, { passive: true });
+      window.addEventListener('mousemove', onDrag);
+      window.addEventListener('touchmove', onDrag, { passive: true });
+      window.addEventListener('mouseup', endDrag);
+      window.addEventListener('touchend', endDrag);
+    }
+
+    // رسم الأسهم التكتيكية
+    function initArrowDrawing() {
+      const pitch = document.getElementById('tactical-pitch');
+      const tempArrow = document.getElementById('temp-arrow');
+      let drawing = false;
+      let startPt = { x: 0, y: 0 };
+
+      const getCoords = (e) => {
+        const rect = pitch.getBoundingClientRect();
+        const clientX = e.touches ? e.touches[0].clientX : e.clientX;
+        const clientY = e.touches ? e.touches[0].clientY : e.clientY;
+        return {
+          x: ((clientX - rect.left) / rect.width) * 1000,
+          y: ((clientY - rect.top) / rect.height) * 620
+        };
+      };
+
+      const onDown = (e) => {
+        if (currentBoardTool === 'move') return;
+        drawing = true;
+        startPt = getCoords(e);
+        tempArrow.setAttribute('x1', startPt.x);
+        tempArrow.setAttribute('y1', startPt.y);
+        tempArrow.setAttribute('x2', startPt.x);
+        tempArrow.setAttribute('y2', startPt.y);
+        tempArrow.setAttribute('stroke', currentBoardTool === 'dashed' ? '#FACC15' : '#EFE2C6');
+        tempArrow.setAttribute('stroke-dasharray', currentBoardTool === 'dashed' ? '12,8' : 'none');
+        tempArrow.setAttribute('marker-end', currentBoardTool === 'dashed' ? 'url(#arrowhead-dashed)' : 'url(#arrowhead-solid)');
+        tempArrow.classList.remove('hidden');
+      };
+
+      const onMove = (e) => {
+        if (!drawing) return;
+        const pt = getCoords(e);
+        tempArrow.setAttribute('x2', pt.x);
+        tempArrow.setAttribute('y2', pt.y);
+      };
+
+      const onUp = (e) => {
+        if (!drawing) return;
+        drawing = false;
+        tempArrow.classList.add('hidden');
+        const endPt = {
+          x: Number(tempArrow.getAttribute('x2')),
+          y: Number(tempArrow.getAttribute('y2'))
+        };
+        if (Math.hypot(endPt.x - startPt.x, endPt.y - startPt.y) > 25) {
+          arrowsList.push({ x1: startPt.x, y1: startPt.y, x2: endPt.x, y2: endPt.y, type: currentBoardTool });
+          renderArrows();
+        }
+      };
+
+      pitch.addEventListener('mousedown', onDown);
+      pitch.addEventListener('touchstart', onDown, { passive: true });
+      window.addEventListener('mousemove', onMove);
+      window.addEventListener('touchmove', onMove, { passive: true });
+      window.addEventListener('mouseup', onUp);
+      window.addEventListener('touchend', onUp);
+    }
+
+    function renderArrows() {
+      const layer = document.getElementById('arrows-layer');
+      layer.innerHTML = '';
+      arrowsList.forEach(a => {
+        const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+        line.setAttribute('x1', a.x1);
+        line.setAttribute('y1', a.y1);
+        line.setAttribute('x2', a.x2);
+        line.setAttribute('y2', a.y2);
+        line.setAttribute('stroke', a.type === 'dashed' ? '#FACC15' : '#EFE2C6');
+        line.setAttribute('stroke-width', '4');
+        if (a.type === 'dashed') line.setAttribute('stroke-dasharray', '12,8');
+        line.setAttribute('marker-end', a.type === 'dashed' ? 'url(#arrowhead-dashed)' : 'url(#arrowhead-solid)');
+        layer.appendChild(line);
+      });
+    }
+
+    function setBoardTool(tool) {
+      currentBoardTool = tool;
+      ['move', 'solid', 'dashed'].forEach(t => {
+        const btn = document.getElementById('tool-' + (t === 'move' ? 'move' : 'arrow-' + t));
+        btn.classList.remove('cream-bg');
+        btn.classList.add('bg-white/10', 'cream-text');
+      });
+      const active = document.getElementById('tool-' + (tool === 'move' ? 'move' : 'arrow-' + tool));
+      active.classList.remove('bg-white/10', 'cream-text');
+      active.classList.add('cream-bg');
+    }
+
+    function undoLastArrow() {
+      arrowsList.pop();
+      renderArrows();
+    }
+
+    function clearAllArrows() {
+      arrowsList = [];
+      renderArrows();
+    }
+
+    function toggleAwayTeam() {
+      showAwayTeam = !showAwayTeam;
+      initPitchTokens();
+    }
+
+    function toggleStandaloneBoard() {
+      const wrapper = document.getElementById('board-wrapper');
+      const btn = document.getElementById('btn-standalone-board');
+      const isExpanded = wrapper.classList.toggle('board-standalone-mode');
+
+      if (isExpanded) {
+        btn.textContent = '✖ إغلاق ملء الشاشة';
+        if (wrapper.requestFullscreen) {
+          wrapper.requestFullscreen().catch(() => {});
+        }
+      } else {
+        btn.textContent = '⛶ ملء الشاشة';
+        if (document.fullscreenElement && document.exitFullscreen) {
+          document.exitFullscreen().catch(() => {});
+        }
+      }
+    }
+
+    function applyPresetFormation(form) {
+      const presets = {
+        '4-3-3': [[92,50],[75,82],[78,60],[78,40],[75,18],[60,50],[52,68],[52,32],[32,80],[26,50],[32,20]],
+        '4-2-3-1': [[92,50],[75,82],[78,60],[78,40],[75,18],[62,62],[62,38],[44,78],[42,50],[44,22],[25,50]],
+        '4-4-2': [[92,50],[75,82],[78,60],[78,40],[75,18],[54,82],[56,60],[56,40],[54,18],[30,60],[30,40]],
+        '3-5-2': [[92,50],[78,72],[80,50],[78,28],[55,86],[60,62],[62,50],[60,38],[55,14],[30,60],[30,40]]
+      };
+      const coords = presets[form] || presets['4-3-3'];
+      coords.forEach((c, i) => {
+        if (homePlayers[i]) {
+          homePlayers[i].x = c[0];
+          homePlayers[i].y = c[1];
+        }
+      });
+      initPitchTokens();
+    }
+
+    // تعديل بيانات اللاعبة
+    function openPlayerModal(idx) {
+      editingPlayerIndex = idx;
+      const p = homePlayers[idx];
+      document.getElementById('edit-player-num').textContent = p.num;
+      document.getElementById('edit-player-name').value = p.name || '';
+      document.getElementById('edit-player-photo').value = '';
+      document.getElementById('player-edit-modal').classList.remove('hidden');
+      document.getElementById('player-edit-modal').classList.add('flex');
+    }
+
+    function closePlayerModal() {
+      document.getElementById('player-edit-modal').classList.add('hidden');
+      document.getElementById('player-edit-modal').classList.remove('flex');
+    }
+
+    function savePlayerModal() {
+      if (editingPlayerIndex === null) return;
+      const p = homePlayers[editingPlayerIndex];
+      p.name = document.getElementById('edit-player-name').value.trim();
+      const fileInput = document.getElementById('edit-player-photo');
+      if (fileInput.files && fileInput.files[0]) {
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          p.photo = e.target.result;
+          savePlayersToStorage();
+          initPitchTokens();
+          closePlayerModal();
+        };
+        reader.readAsDataURL(fileInput.files[0]);
+      } else {
+        savePlayersToStorage();
+        initPitchTokens();
+        closePlayerModal();
+      }
+    }
+
+    function savePlayersToStorage() {
+      try { localStorage.setItem(PLAYERS_KEY, JSON.stringify(homePlayers)); } catch (e) {}
+    }
+
+    function loadSavedPlayers() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(PLAYERS_KEY));
+        if (Array.isArray(saved) && saved.length === 11) homePlayers = saved;
+      } catch (e) {}
+    }
+
+    // الشعار والهوية البصرية
+    function handleCrestUpload(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        const dataUrl = e.target.result;
+        const img = document.getElementById('custom-crest-img');
+        const pImg = document.getElementById('poster-crest');
+        img.src = dataUrl;
+        img.classList.remove('hidden');
+        pImg.src = dataUrl;
+        pImg.classList.remove('hidden');
+        document.getElementById('default-crest-svg').classList.add('hidden');
+        try {
+          const saved = JSON.parse(localStorage.getItem(THEME_KEY) || '{}');
+          saved.logoData = dataUrl;
+          localStorage.setItem(THEME_KEY, JSON.stringify(saved));
+        } catch (err) {}
+        showToast('تم تحديث شعار النادي بنجاح');
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function openThemeModal() {
+      document.getElementById('theme-modal').classList.remove('hidden');
+      document.getElementById('theme-modal').classList.add('flex');
+    }
+
+    function closeThemeModal() {
+      document.getElementById('theme-modal').classList.add('hidden');
+      document.getElementById('theme-modal').classList.remove('flex');
+    }
+
+    function loadSavedTheme() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(THEME_KEY) || '{}');
+        if (saved.clubName) {
+          document.getElementById('setting-club-name').value = saved.clubName;
+          document.getElementById('header-club-name').textContent = saved.clubName;
+        }
+        if (saved.primaryColor) {
+          document.getElementById('setting-primary-color').value = saved.primaryColor;
+          document.documentElement.style.setProperty('--club-primary', saved.primaryColor);
+        }
+        if (saved.creamColor) {
+          document.getElementById('setting-cream-color').value = saved.creamColor;
+          document.documentElement.style.setProperty('--club-cream', saved.creamColor);
+        }
+        if (saved.logoData) {
+          const img = document.getElementById('custom-crest-img');
+          const pImg = document.getElementById('poster-crest');
+          img.src = saved.logoData;
+          img.classList.remove('hidden');
+          pImg.src = saved.logoData;
+          pImg.classList.remove('hidden');
+          document.getElementById('default-crest-svg').classList.add('hidden');
+        }
+      } catch (e) {}
+    }
+
+    function applyCustomTheme() {
+      const clubName = document.getElementById('setting-club-name').value || 'الاتحاد الرياضي الأزموري';
+      const primaryColor = document.getElementById('setting-primary-color').value;
+      const creamColor = document.getElementById('setting-cream-color').value;
+
+      document.getElementById('header-club-name').textContent = clubName;
+      document.documentElement.style.setProperty('--club-primary', primaryColor);
+      document.documentElement.style.setProperty('--club-cream', creamColor);
+
+      try {
+        const saved = JSON.parse(localStorage.getItem(THEME_KEY) || '{}');
+        saved.clubName = clubName;
+        saved.primaryColor = primaryColor;
+        saved.creamColor = creamColor;
+        localStorage.setItem(THEME_KEY, JSON.stringify(saved));
+      } catch (e) {}
+      updateLivePreview();
+    }
+
+    function resetDefaultTheme() {
+      document.getElementById('setting-club-name').value = 'الاتحاد الرياضي الأزموري';
+      document.getElementById('setting-primary-color').value = '#531320';
+      document.getElementById('setting-cream-color').value = '#EFE2C6';
+      applyCustomTheme();
+      showToast('تمت استعادة ألوان الشعار الأصلية');
+    }
+
+    // حفظ المباراة والأرشيف
+    function saveCurrentMatch() {
+      const match = {
+        id: Date.now(),
+        category: document.getElementById('match-category').value,
+        opponent: document.getElementById('opponent-name').value || 'خصم غير محدد',
+        date: document.getElementById('match-date').value,
+        scoreHome: document.getElementById('score-home').value,
+        scoreAway: document.getElementById('score-away').value,
+        formationHome: document.getElementById('formation-home').value,
+        possession: document.getElementById('stat-possession').value,
+        strengths: document.getElementById('team-strengths').value,
+        weaknesses: document.getElementById('team-weaknesses').value,
+        oppWeaknesses: document.getElementById('opp-weaknesses').value,
+        recommendations: document.getElementById('opp-recommendations').value
+      };
+      const list = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+      list.unshift(match);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+      updateArchiveBadge();
+      showToast('تم حفظ تقرير المباراة في الأرشيف');
+    }
+
+    function updateArchiveBadge() {
+      const list = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+      document.getElementById('archive-count').textContent = list.length;
+    }
+
+    function renderArchive() {
+      const list = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+      const container = document.getElementById('archive-list');
+      if (!list.length) {
+        container.innerHTML = '<p class="text-xs text-[#EFE2C6]/70">لا توجد مباريات محفوظة بعد.</p>';
+        return;
+      }
+      container.innerHTML = list.map(m => `
+        <div class="bg-black/35 border cream-border rounded-xl p-3 flex items-center justify-between">
+          <div>
+            <div class="font-bold text-sm cream-text">ضد ${m.opponent} (${m.scoreHome} - ${m.scoreAway})</div>
+            <div class="text-xs text-[#EFE2C6]/70">${m.category} • ${m.date}</div>
+          </div>
+          <button onclick="deleteMatch(${m.id})" class="px-2.5 py-1 rounded-lg bg-rose-900/70 text-rose-200 text-xs">حذف</button>
+        </div>
+      `).join('');
+    }
+
+    function deleteMatch(id) {
+      let list = JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+      list = list.filter(m => m.id !== id);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(list));
+      updateArchiveBadge();
+      renderArchive();
+    }
+
+    function copyAIPrompt() {
+      const text = `حلل لي مباراة نادي الاتحاد الرياضي الأزموري (${document.getElementById('match-category').value}) ضد ${document.getElementById('opponent-name').value || 'الخصم'}، النتيجة ${document.getElementById('score-home').value}-${document.getElementById('score-away').value}، التشكيل ${document.getElementById('formation-home').value}، الاستحواذ ${document.getElementById('stat-possession').value}%.\nنقاط القوة:\n${document.getElementById('team-strengths').value}\nالثغرات:\n${document.getElementById('team-weaknesses').value}\nالخصم:\n${document.getElementById('opp-weaknesses').value}`;
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      document.execCommand('copy');
+      document.body.removeChild(ta);
+      showToast('تم نسخ معطيات المباراة للصقها في الذكاء الاصطناعي');
+    }
+
+    function exportPosterAsPNG() {
+      const el = document.getElementById('poster-export-area');
+      html2canvas(el, { backgroundColor: '#380b14', scale: 2 }).then(canvas => {
+        const link = document.createElement('a');
+        link.download = `تقرير_اتحاد_ازمور_${Date.now()}.png`;
+        link.href = canvas.toDataURL('image/png');
+        link.click();
+      });
+    }
+
+    function exportPosterAsPDF() {
+      const el = document.getElementById('poster-export-area');
+      html2canvas(el, { backgroundColor: '#380b14', scale: 2 }).then(canvas => {
+        const imgData = canvas.toDataURL('image/png');
+        const { jsPDF } = window.jspdf;
+        const pdf = new jsPDF('p', 'mm', 'a4');
+        const pdfWidth = pdf.internal.pageSize.getWidth();
+        const pdfHeight = (canvas.height * pdfWidth) / canvas.width;
+        pdf.addImage(imgData, 'PNG', 0, 10, pdfWidth, pdfHeight);
+        pdf.save(`تقرير_اتحاد_ازمور_${Date.now()}.pdf`);
+      });
+    }
+
+    function downloadStandaloneApp() {
+      const htmlContent = '<!DOCTYPE html>\n' + document.documentElement.outerHTML;
+      const blob = new Blob([htmlContent], { type: 'text/html;charset=utf-8' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = 'منصة_تحليل_اتحاد_ازمور_النسوي.html';
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast('تم تنزيل البرنامج على جهازك');
+    }
+
+    function resetForm() {
+      document.getElementById('opponent-name').value = '';
+      document.getElementById('score-home').value = 0;
+      document.getElementById('score-away').value = 0;
+      document.getElementById('team-strengths').value = '';
+      document.getElementById('team-weaknesses').value = '';
+      document.getElementById('opp-weaknesses').value = '';
+      document.getElementById('opp-recommendations').value = '';
+      clearAllArrows();
+      updateLivePreview();
+      showToast('تم تفريغ الحقول لمباراة جديدة');
+    }
+
+    window.addEventListener('DOMContentLoaded', () => {
+      const dateInput = document.getElementById('match-date');
+      if (dateInput && !dateInput.value) {
+        dateInput.value = new Date().toISOString().split('T')[0];
+      }
+      loadSavedTheme();
+      loadSavedPlayers();
+      initPitchTokens();
+      initArrowDrawing();
+      updateSliders();
+      updateArchiveBadge();
+      updateLivePreview();
+    });
+  </script>
+
+</body></html>
